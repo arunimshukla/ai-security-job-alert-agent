@@ -1914,9 +1914,9 @@
     "discovery:global:503c318e11127a0adc0a": {
       "company": "Veeva Systems",
       "eligible": false,
-      "fingerprint": "9b0f0fe7b1b49bba3dbc5024",
+      "fingerprint": "e95dd08c32b67b574ca5c6a0",
       "first_seen_at": "2026-11-27T01:32:16+00:00",
-      "last_seen_at": "2026-11-29T07:32:17+00:00",
+      "last_seen_at": "2026-11-29T08:32:20+00:00",
       "title": "Product Marketing Manager - Ostro",
       "url": "https://remoteOK.com/remote-jobs/remote-product-marketing-manager-ostro-veeva-systems-1138153"
     },
@@ -3661,9 +3661,9 @@
     "discovery:global:c32f05775fff898a5219": {
       "company": "aduna",
       "eligible": false,
-      "fingerprint": "4a3a6f150f98c33a213fc68a",
+      "fingerprint": "b6425a1f69aac14e661947c1",
       "first_seen_at": "2026-11-27T07:32:19+00:00",
-      "last_seen_at": "2026-11-29T07:32:17+00:00",
+      "last_seen_at": "2026-11-29T08:32:20+00:00",
       "title": "Developer Advocate - Network APIs",
       "url": "https://remoteOK.com/remote-jobs/remote-developer-advocate-network-apis-aduna-1138170"
     },
