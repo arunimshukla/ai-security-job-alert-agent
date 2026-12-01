@@ -1668,6 +1668,15 @@
       "title": "Content Marketing Manager",
       "url": "https://himalayas.app/companies/csi/jobs/content-marketing-manager"
     },
+    "discovery:global:3fad9b5185de340bae67": {
+      "company": "Trengo",
+      "eligible": false,
+      "fingerprint": "6dd6fcdbe737aefc4310b699",
+      "first_seen_at": "2026-12-01T02:17:16+00:00",
+      "last_seen_at": "2026-12-01T02:17:16+00:00",
+      "title": "Product Marketing Manager",
+      "url": "https://himalayas.app/companies/trengo/jobs/product-marketing-manager"
+    },
     "discovery:global:3ff69e4560e612b0994a": {
       "company": "Outmarket AI",
       "eligible": false,
@@ -3441,6 +3450,15 @@
       "last_seen_at": "2026-11-05T11:17:16+00:00",
       "title": "Sr. Product Marketing Manager, LATAM",
       "url": "https://remotefirstjobs.com/companies/okx/jobs/sr-product-marketing-manager-latam-879531"
+    },
+    "discovery:global:b0ac6f9fd6b9e690697b": {
+      "company": "Carson Group",
+      "eligible": false,
+      "fingerprint": "371707d96d0c2fc0a622b417",
+      "first_seen_at": "2026-12-01T02:17:16+00:00",
+      "last_seen_at": "2026-12-01T02:17:16+00:00",
+      "title": "Product Marketing Manager",
+      "url": "https://himalayas.app/companies/carson-group/jobs/product-marketing-manager"
     },
     "discovery:global:b0fdda98b495fc155b57": {
       "company": "OpenAI",
