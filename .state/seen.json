@@ -2022,9 +2022,9 @@
     "discovery:global:503c318e11127a0adc0a": {
       "company": "Veeva Systems",
       "eligible": false,
-      "fingerprint": "7de9bc85f2bb4a37c58cc57e",
+      "fingerprint": "4a81d6e84c73429304c3ade3",
       "first_seen_at": "2026-11-27T01:32:16+00:00",
-      "last_seen_at": "2026-12-01T14:32:17+00:00",
+      "last_seen_at": "2026-12-01T15:32:19+00:00",
       "title": "Product Marketing Manager - Ostro",
       "url": "https://remoteOK.com/remote-jobs/remote-product-marketing-manager-ostro-veeva-systems-1138153"
     },
@@ -3940,9 +3940,9 @@
     "discovery:global:c32f05775fff898a5219": {
       "company": "aduna",
       "eligible": false,
-      "fingerprint": "1b253d732d5da1a72b02cd29",
+      "fingerprint": "97d8dd8156e8563034e7919c",
       "first_seen_at": "2026-11-27T07:32:19+00:00",
-      "last_seen_at": "2026-12-01T14:32:17+00:00",
+      "last_seen_at": "2026-12-01T15:32:19+00:00",
       "title": "Developer Advocate - Network APIs",
       "url": "https://remoteOK.com/remote-jobs/remote-developer-advocate-network-apis-aduna-1138170"
     },
@@ -4684,6 +4684,15 @@
       "last_seen_at": "2026-11-28T09:17:15+00:00",
       "title": "Social Media Manager",
       "url": "https://himalayas.app/companies/pavago/jobs/social-media-manager-2618201510"
+    },
+    "discovery:global:e63e54717ddce20d7f75": {
+      "company": "Dietivo",
+      "eligible": false,
+      "fingerprint": "38cf50dacdcec4daee83068d",
+      "first_seen_at": "2026-12-01T15:32:19+00:00",
+      "last_seen_at": "2026-12-01T15:32:19+00:00",
+      "title": "Social Media Manager",
+      "url": "https://remotegig.in/jobs/dietivo-social-media-manager-92a3d52a"
     },
     "discovery:global:e640a95d7d819498e789": {
       "company": "SeatGeek",
