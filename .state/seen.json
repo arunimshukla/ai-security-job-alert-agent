@@ -1308,6 +1308,15 @@
       "title": "SOCIAL MEDIA & SEO MANAGER",
       "url": "https://weworkremotely.com/remote-jobs/ace-stainless-supply-social-media-seo-manager-2"
     },
+    "discovery:global:295d4abef1550fd60a11": {
+      "company": "Sumo Logic",
+      "eligible": false,
+      "fingerprint": "0715a4a6e415d33c87666df2",
+      "first_seen_at": "2026-12-01T08:17:23+00:00",
+      "last_seen_at": "2026-12-01T08:17:23+00:00",
+      "title": "Principal Product Marketing Manager",
+      "url": "https://himalayas.app/companies/sumo-logic/jobs/principal-product-marketing-manager"
+    },
     "discovery:global:29a9963cbf71583e00bf": {
       "company": "SpecterOps",
       "eligible": false,
@@ -1874,6 +1883,15 @@
       "last_seen_at": "2026-11-27T18:47:15+00:00",
       "title": "Developer Relations Engineer",
       "url": "https://weworkremotely.com/remote-jobs/tailscale-developer-relations-engineer-1"
+    },
+    "discovery:global:4bc62b4403e3f9805462": {
+      "company": "Pindrop",
+      "eligible": false,
+      "fingerprint": "c2c3fd3107fb8a1ccff3ad30",
+      "first_seen_at": "2026-12-01T08:17:23+00:00",
+      "last_seen_at": "2026-12-01T08:17:23+00:00",
+      "title": "Senior Director of Product Marketing",
+      "url": "https://himalayas.app/companies/pindrop/jobs/senior-director-of-product-marketing-7442265178"
     },
     "discovery:global:4bfc422160821c7e965a": {
       "company": "Pavago",
@@ -3099,6 +3117,15 @@
       "last_seen_at": "2026-11-30T18:32:22+00:00",
       "title": "Senior Social Media Manager:in (m/w/d)",
       "url": "https://www.arbeitnow.com/jobs/companies/realstudio-gmbh/senior-social-media-managerin-berlin-400861"
+    },
+    "discovery:global:98fe4972f6155b7079d0": {
+      "company": "ConnectWise",
+      "eligible": false,
+      "fingerprint": "f2550af42567b917ad6e921d",
+      "first_seen_at": "2026-12-01T08:17:23+00:00",
+      "last_seen_at": "2026-12-01T08:17:23+00:00",
+      "title": "Sr. Product Marketing Manager",
+      "url": "https://himalayas.app/companies/connectwise/jobs/sr-product-marketing-manager"
     },
     "discovery:global:9936c0a63e6b6bdcd5bf": {
       "company": "Trade Nation",
@@ -7064,10 +7091,10 @@
     "greenhouse:SentinelOne:2315e923f05dbf55d465": {
       "company": "SentinelOne",
       "eligible": false,
-      "fingerprint": "129dc6533e60cccd9c965b13",
+      "fingerprint": "5565d7d07fe29af68a2cc4a7",
       "first_seen_at": "2026-11-26T08:32:17+00:00",
-      "last_seen_at": "2026-11-30T16:32:46+00:00",
-      "title": "Recruiting Coordinator",
+      "last_seen_at": "2026-12-01T08:17:23+00:00",
+      "title": "Recruiting Coordinator (6-month contract)",
       "url": "https://www.sentinelone.com/jobs/?gh_jid=8213934003"
     },
     "greenhouse:SentinelOne:2349da5e9ca6f0f870ef": {
@@ -7343,10 +7370,10 @@
     "greenhouse:SentinelOne:37aeb43553807caac5a3": {
       "company": "SentinelOne",
       "eligible": false,
-      "fingerprint": "3588306e9e5f1698309f4900",
+      "fingerprint": "f85ede8b20fd5d3465600479",
       "first_seen_at": "2026-11-26T08:32:17+00:00",
-      "last_seen_at": "2026-11-30T16:32:46+00:00",
-      "title": "Recruiting Coordinator",
+      "last_seen_at": "2026-12-01T08:17:23+00:00",
+      "title": "Recruiting Coordinator (6-month contract)",
       "url": "https://www.sentinelone.com/jobs/?gh_jid=8213937003"
     },
     "greenhouse:SentinelOne:384d6706552b5d3ba380": {
