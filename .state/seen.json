@@ -2823,9 +2823,9 @@
     "discovery:global:830db7730c3fb09da382": {
       "company": "Fullsteam Personnel, LLC",
       "eligible": false,
-      "fingerprint": "bad5915479fa05632f8198bd",
+      "fingerprint": "0b270a7da2c7320be679f862",
       "first_seen_at": "2026-12-01T06:02:18+00:00",
-      "last_seen_at": "2026-12-01T06:02:18+00:00",
+      "last_seen_at": "2026-12-01T07:02:19+00:00",
       "title": "Content Marketing Manager",
       "url": "https://startup.jobs/content-marketing-manager-fullsteam-personnel-llc-10912336?utm_source=rss&utm_medium=feed&utm_campaign=remote"
     },
@@ -3018,6 +3018,15 @@
       "last_seen_at": "2026-11-17T20:02:16+00:00",
       "title": "Senior Product Marketing Manager",
       "url": "https://startup.jobs/senior-product-marketing-manager-ordergroove-10791434?utm_source=rss&utm_medium=feed&utm_campaign=remote"
+    },
+    "discovery:global:940a862e09bd5219d277": {
+      "company": "LiveKit",
+      "eligible": false,
+      "fingerprint": "43cd38105dc9eb7524a4bedf",
+      "first_seen_at": "2026-12-01T07:02:19+00:00",
+      "last_seen_at": "2026-12-01T07:02:19+00:00",
+      "title": "Staff Developer Advocate \u2013 Content",
+      "url": "https://startup.jobs/staff-developer-advocate-content-livekit-10912673?utm_source=rss&utm_medium=feed&utm_campaign=remote"
     },
     "discovery:global:951797b272a5dc9315ef": {
       "company": "RTB House",
