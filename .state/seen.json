@@ -3901,6 +3901,15 @@
       "title": "Senior Product Marketing Manager, Monetization",
       "url": "https://himalayas.app/companies/bask-health/jobs/senior-product-marketing-manager-monetization"
     },
+    "discovery:global:b3e278bf22911f449854": {
+      "company": "Dropbox",
+      "eligible": false,
+      "fingerprint": "e7cb0e327adf64582ded5dcc",
+      "first_seen_at": "2026-12-02T18:47:19+00:00",
+      "last_seen_at": "2026-12-02T18:47:19+00:00",
+      "title": "Product Marketing Manager, Dropbox Platform",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-product-marketing-manager-dropbox-platform"
+    },
     "discovery:global:b537b1f45117193ccec5": {
       "company": "LastPass",
       "eligible": false,
@@ -4927,6 +4936,15 @@
       "last_seen_at": "2026-11-21T16:17:21+00:00",
       "title": "Briefing Content Strategist",
       "url": "https://jobicy.com/jobs/163661-briefing-content-strategist"
+    },
+    "discovery:global:e28c75a2921ac50740f0": {
+      "company": "Dropbox",
+      "eligible": false,
+      "fingerprint": "713f88810e81fce655dbbc1d",
+      "first_seen_at": "2026-12-02T18:47:19+00:00",
+      "last_seen_at": "2026-12-02T18:47:19+00:00",
+      "title": "Product Marketing Manager, DBX Platforms",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-product-marketing-manager-dbx-platforms"
     },
     "discovery:global:e3639c666041a706c3b8": {
       "company": "Dragos",
@@ -7271,9 +7289,9 @@
     "greenhouse:SentinelOne:12b1441a9396e92da419": {
       "company": "SentinelOne",
       "eligible": false,
-      "fingerprint": "534428fa7d8034e454c3fed8",
+      "fingerprint": "94bb74ba3515a030da219803",
       "first_seen_at": "2026-11-03T16:42:16+00:00",
-      "last_seen_at": "2026-11-03T16:42:16+00:00",
+      "last_seen_at": "2026-12-02T18:47:19+00:00",
       "title": "Principal Account Executive, Commercial (Northeast)",
       "url": "https://www.sentinelone.com/jobs/?gh_jid=7994217003"
     },
@@ -8189,9 +8207,9 @@
     "greenhouse:SentinelOne:53f20d35dd8444d1bcf4": {
       "company": "SentinelOne",
       "eligible": false,
-      "fingerprint": "a4acbdd4277cac54828a60b1",
+      "fingerprint": "0932a635b10f3ea5edd2e2a8",
       "first_seen_at": "2026-11-03T16:42:16+00:00",
-      "last_seen_at": "2026-11-03T16:42:16+00:00",
+      "last_seen_at": "2026-12-02T18:47:19+00:00",
       "title": "Principal Account Executive, Commercial (Midwest)",
       "url": "https://www.sentinelone.com/jobs/?gh_jid=7994193003"
     },
@@ -8657,9 +8675,9 @@
     "greenhouse:SentinelOne:7aa05e9ab5fdbc7d73f1": {
       "company": "SentinelOne",
       "eligible": false,
-      "fingerprint": "43b71799abdb0d2d4d5f032d",
+      "fingerprint": "b5a1f847004d7051a6dcbd05",
       "first_seen_at": "2026-11-03T16:42:16+00:00",
-      "last_seen_at": "2026-11-03T16:42:16+00:00",
+      "last_seen_at": "2026-12-02T18:47:19+00:00",
       "title": "Principal Account Executive, Commercial (South)",
       "url": "https://www.sentinelone.com/jobs/?gh_jid=7994370003"
     },
@@ -9611,9 +9629,9 @@
     "greenhouse:SentinelOne:c1f9bbebee3c7106c1e0": {
       "company": "SentinelOne",
       "eligible": false,
-      "fingerprint": "f76d09eea11540e910c285ef",
+      "fingerprint": "b273623c014c78179375b996",
       "first_seen_at": "2026-11-03T16:42:16+00:00",
-      "last_seen_at": "2026-11-03T16:42:16+00:00",
+      "last_seen_at": "2026-12-02T18:47:19+00:00",
       "title": "Sr. Commercial Sales Representative",
       "url": "https://www.sentinelone.com/jobs/?gh_jid=7895264003"
     },
