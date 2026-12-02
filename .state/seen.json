@@ -4075,9 +4075,9 @@
     "discovery:global:c32f05775fff898a5219": {
       "company": "aduna",
       "eligible": false,
-      "fingerprint": "79ceb881667b7680274f050e",
+      "fingerprint": "4863f7e38f91eb7972b6b326",
       "first_seen_at": "2026-11-27T07:32:19+00:00",
-      "last_seen_at": "2026-12-02T11:32:15+00:00",
+      "last_seen_at": "2026-12-02T12:32:20+00:00",
       "title": "Developer Advocate - Network APIs",
       "url": "https://remoteOK.com/remote-jobs/remote-developer-advocate-network-apis-aduna-1138170"
     },
@@ -5369,6 +5369,15 @@
       "title": "Software Engineer 1 - Cloud Infrastructure",
       "url": "https://abnormal.ai/careers/jobs/8015179003?gh_jid=8015179003"
     },
+    "greenhouse:Abnormal Security:19e9ade61433a4859c16": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "bc9c5f8054d7dce7aefabf60",
+      "first_seen_at": "2026-12-02T12:32:20+00:00",
+      "last_seen_at": "2026-12-02T12:32:20+00:00",
+      "title": "Sales Development Representative, Middle East Market",
+      "url": "https://abnormal.ai/careers/jobs/8215543003?gh_jid=8215543003"
+    },
     "greenhouse:Abnormal Security:1de90cb75106087b758c": {
       "company": "Abnormal Security",
       "eligible": false,
@@ -5782,6 +5791,15 @@
       "last_seen_at": "2026-11-03T16:42:16+00:00",
       "title": "Software Engineer - Backend - Behavioral Security Products",
       "url": "https://abnormal.ai/careers/jobs/7995027003?gh_jid=7995027003"
+    },
+    "greenhouse:Abnormal Security:7720ee1fbbb292e1db9c": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "c21b78b1ad03aad66612f7ad",
+      "first_seen_at": "2026-12-02T12:32:20+00:00",
+      "last_seen_at": "2026-12-02T12:32:20+00:00",
+      "title": "Sales Development Representative, Middle East Market",
+      "url": "https://abnormal.ai/careers/jobs/8222101003?gh_jid=8222101003"
     },
     "greenhouse:Abnormal Security:777f5996929e777401f0": {
       "company": "Abnormal Security",
