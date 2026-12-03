@@ -569,6 +569,15 @@
       "title": "Sales Development Representative",
       "url": "https://jobs.ashbyhq.com/witnessai/c9e8f872-3554-4550-9cf1-b8c5910cd11a/application"
     },
+    "ashby:WitnessAI:e63b6fcd80f120a0169a": {
+      "company": "WitnessAI",
+      "eligible": false,
+      "fingerprint": "6342baea4fbd66ab22d10c07",
+      "first_seen_at": "2026-12-03T18:02:27+00:00",
+      "last_seen_at": "2026-12-03T18:02:27+00:00",
+      "title": "Manager, Sales Engineering",
+      "url": "https://jobs.ashbyhq.com/witnessai/f516f960-01c2-483d-8209-346ccf76d86a/application"
+    },
     "ashby:WitnessAI:f1afdb96d60e04548d9b": {
       "company": "WitnessAI",
       "eligible": false,
@@ -7424,9 +7433,9 @@
     "greenhouse:SentinelOne:04a3212d8ec09831bf41": {
       "company": "SentinelOne",
       "eligible": false,
-      "fingerprint": "7952d1843e6813246a748634",
+      "fingerprint": "51d598b6614066a9fd991d04",
       "first_seen_at": "2026-11-03T16:42:16+00:00",
-      "last_seen_at": "2026-11-03T16:42:16+00:00",
+      "last_seen_at": "2026-12-03T18:02:27+00:00",
       "title": "Staff Forward Deploy Engineer (Fullstack - Java/React)",
       "url": "https://www.sentinelone.com/jobs/?gh_jid=7733958003"
     },
@@ -8288,9 +8297,9 @@
     "greenhouse:SentinelOne:45f03179a548b3089dfb": {
       "company": "SentinelOne",
       "eligible": false,
-      "fingerprint": "6cc500fdcd64a24a6f5c219d",
+      "fingerprint": "b7604eec6bfe51f4bb3f14c2",
       "first_seen_at": "2026-11-06T22:02:16+00:00",
-      "last_seen_at": "2026-11-10T20:32:20+00:00",
+      "last_seen_at": "2026-12-03T18:02:27+00:00",
       "title": "Senior Software Engineer - Analyst Experience (Java)",
       "url": "https://www.sentinelone.com/jobs/?gh_jid=7772360003"
     },
@@ -8927,9 +8936,9 @@
     "greenhouse:SentinelOne:754b1f73e1a6e038e4ea": {
       "company": "SentinelOne",
       "eligible": false,
-      "fingerprint": "65b02ca8a56ef3a82f057dfd",
+      "fingerprint": "d63cb8896827c2d78bec4171",
       "first_seen_at": "2026-11-03T16:42:16+00:00",
-      "last_seen_at": "2026-11-03T16:42:16+00:00",
+      "last_seen_at": "2026-12-03T18:02:27+00:00",
       "title": "Senior Technical Program Manager, Services Operations",
       "url": "https://www.sentinelone.com/jobs/?gh_jid=8008762003"
     },
@@ -10610,9 +10619,9 @@
     "greenhouse:SentinelOne:f0710b7334fa885d6289": {
       "company": "SentinelOne",
       "eligible": false,
-      "fingerprint": "e5bdb927ac25384ceab81ed2",
+      "fingerprint": "8781c082db3bd0699f3d2b1d",
       "first_seen_at": "2026-11-03T16:42:16+00:00",
-      "last_seen_at": "2026-11-03T16:42:16+00:00",
+      "last_seen_at": "2026-12-03T18:02:27+00:00",
       "title": "Staff Backend Software Engineer - Agent Platform (Python/Go)",
       "url": "https://www.sentinelone.com/jobs/?gh_jid=7818963003"
     },
