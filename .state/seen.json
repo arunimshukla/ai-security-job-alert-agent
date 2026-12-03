@@ -2040,9 +2040,9 @@
     "discovery:global:48715d1ebc353981e426": {
       "company": "Pulse iD",
       "eligible": false,
-      "fingerprint": "8bfa632b518925ad706dda15",
+      "fingerprint": "ce8642eff62592134a1897af",
       "first_seen_at": "2026-12-03T04:32:20+00:00",
-      "last_seen_at": "2026-12-03T10:32:23+00:00",
+      "last_seen_at": "2026-12-03T11:32:17+00:00",
       "title": "Regional Marketing Communications Manager \u00e2\u0080\u0093 GCC",
       "url": "https://remoteOK.com/remote-jobs/remote-regional-marketing-communications-manager-gcc-pulse-id-1138439"
     },
@@ -4840,9 +4840,9 @@
     "discovery:global:d72aa5b01356076ed576": {
       "company": "NielsenIQ",
       "eligible": false,
-      "fingerprint": "ce97f08650d3d6b8d495cf94",
+      "fingerprint": "457a195cb0ca5abe165025f5",
       "first_seen_at": "2026-12-03T08:33:03+00:00",
-      "last_seen_at": "2026-12-03T10:32:23+00:00",
+      "last_seen_at": "2026-12-03T11:32:17+00:00",
       "title": "AI Product Marketing Lead",
       "url": "https://remoteOK.com/remote-jobs/remote-ai-product-marketing-lead-nielseniq-1138444"
     },
@@ -10183,6 +10183,15 @@
       "last_seen_at": "2026-11-19T17:17:15+00:00",
       "title": "Service Manager, Threat Services",
       "url": "https://www.sentinelone.com/jobs/?gh_jid=8204555003"
+    },
+    "greenhouse:SentinelOne:dc89b3c4e3adec0c56cf": {
+      "company": "SentinelOne",
+      "eligible": false,
+      "fingerprint": "55819b3d02b277ec854e66d3",
+      "first_seen_at": "2026-12-03T11:32:17+00:00",
+      "last_seen_at": "2026-12-03T11:32:17+00:00",
+      "title": "Enterprise Sales Representative",
+      "url": "https://www.sentinelone.com/jobs/?gh_jid=8219324003"
     },
     "greenhouse:SentinelOne:dd80f4a598aefed973ca": {
       "company": "SentinelOne",
