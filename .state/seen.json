@@ -4675,6 +4675,15 @@
       "title": "Product Marketing Coach",
       "url": "https://himalayas.app/companies/leland/jobs/product-marketing-coach"
     },
+    "discovery:global:ca9e35f9c50bbe92a25e": {
+      "company": "Digital Media Management",
+      "eligible": false,
+      "fingerprint": "a0cc2c19a4f62e4db1723057",
+      "first_seen_at": "2026-12-03T22:17:17+00:00",
+      "last_seen_at": "2026-12-03T22:17:17+00:00",
+      "title": "Jr Social Media Manager",
+      "url": "https://himalayas.app/companies/digital-media-management/jobs/jr-social-media-manager-5768930347"
+    },
     "discovery:global:ca9e576b649e90ad0561": {
       "company": "Zapier",
       "eligible": false,
@@ -7271,10 +7280,10 @@
     "greenhouse:Dropzone AI:76e78ac8c4e114e978c7": {
       "company": "Dropzone AI",
       "eligible": false,
-      "fingerprint": "a6d54f5ca79637a40b0fcb96",
+      "fingerprint": "be2eb4ffaad873dc71ec2b01",
       "first_seen_at": "2026-11-15T13:17:42+00:00",
-      "last_seen_at": "2026-11-15T13:17:42+00:00",
-      "title": "Senior DevOps Engineer",
+      "last_seen_at": "2026-12-03T22:17:17+00:00",
+      "title": "Principal DevOps Engineer",
       "url": "https://job-boards.greenhouse.io/dropzoneai/jobs/4317969009"
     },
     "greenhouse:Dropzone AI:b5045c86cfad0e2381b1": {
@@ -10282,6 +10291,15 @@
       "last_seen_at": "2026-11-03T16:42:16+00:00",
       "title": "Senior Product Marketing Manager, MSSP",
       "url": "https://www.sentinelone.com/jobs/?gh_jid=8016031003"
+    },
+    "greenhouse:SentinelOne:d34ef88e4e0cdb39d28c": {
+      "company": "SentinelOne",
+      "eligible": false,
+      "fingerprint": "1961d3bc6c9534822138fad8",
+      "first_seen_at": "2026-12-03T22:17:17+00:00",
+      "last_seen_at": "2026-12-03T22:17:17+00:00",
+      "title": "Sr. Technical Support Engineer, Frontline",
+      "url": "https://www.sentinelone.com/jobs/?gh_jid=8005522003"
     },
     "greenhouse:SentinelOne:d3edb468d466593d541e": {
       "company": "SentinelOne",
