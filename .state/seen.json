@@ -3586,6 +3586,15 @@
       "title": "Product Marketing Manager",
       "url": "https://remotefirstjobs.com/companies/thanx/jobs/product-marketing-manager-883138"
     },
+    "discovery:global:86673193f6c6ffe3f5d4": {
+      "company": "Level Access",
+      "eligible": false,
+      "fingerprint": "53157e40e672c05835157149",
+      "first_seen_at": "2026-12-04T19:17:15+00:00",
+      "last_seen_at": "2026-12-04T19:17:15+00:00",
+      "title": "Senior Technical Product Marketing Manager",
+      "url": "https://himalayas.app/companies/level-access/jobs/senior-technical-product-marketing-manager"
+    },
     "discovery:global:8754d77f7d1f68a503af": {
       "company": "Supabase",
       "eligible": false,
@@ -7736,6 +7745,15 @@
       "last_seen_at": "2026-11-13T15:47:15+00:00",
       "title": "Solutions Engineer- Federal",
       "url": "https://job-boards.greenhouse.io/hiddenlayer/jobs/5162409007"
+    },
+    "greenhouse:HiddenLayer:3bff557f2f57a00e970f": {
+      "company": "HiddenLayer",
+      "eligible": false,
+      "fingerprint": "321c7cb7755161622ecf3ab8",
+      "first_seen_at": "2026-12-04T19:17:15+00:00",
+      "last_seen_at": "2026-12-04T19:17:15+00:00",
+      "title": "Enterprise Account Director- UK",
+      "url": "https://job-boards.greenhouse.io/hiddenlayer/jobs/5317291007"
     },
     "greenhouse:HiddenLayer:3fb99418663631bd11dc": {
       "company": "HiddenLayer",
