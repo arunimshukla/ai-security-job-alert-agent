@@ -7811,9 +7811,9 @@
     "greenhouse:HiddenLayer:d27f915fb683fb6b550d": {
       "company": "HiddenLayer",
       "eligible": false,
-      "fingerprint": "fdd5e3b5288e6550dcd305f9",
+      "fingerprint": "9f15a108da02eb4f953c0af9",
       "first_seen_at": "2026-11-03T19:37:29+00:00",
-      "last_seen_at": "2026-11-03T19:37:29+00:00",
+      "last_seen_at": "2026-12-04T17:47:19+00:00",
       "title": "Software Engineer (Portugal)",
       "url": "https://job-boards.greenhouse.io/hiddenlayer/jobs/4676069007"
     },
@@ -11555,6 +11555,15 @@
       "last_seen_at": "2026-11-20T02:32:17+00:00",
       "title": "Principal Cloud Platform Engineer - India",
       "url": "https://jobs.lever.co/jumpcloud/2eeaedae-6d0b-49d1-874d-1651e735e6e7/apply"
+    },
+    "lever:JumpCloud:783fafd1a3937a758103": {
+      "company": "JumpCloud",
+      "eligible": false,
+      "fingerprint": "ab183d19f754d69fc082c269",
+      "first_seen_at": "2026-12-04T17:47:19+00:00",
+      "last_seen_at": "2026-12-04T17:47:19+00:00",
+      "title": "Channel Account Manager, MSP - Mexico",
+      "url": "https://jobs.lever.co/jumpcloud/57d05798-578c-4989-b8e0-707e8b4899dd/apply"
     },
     "lever:JumpCloud:80570297e0dec1a4ef8c": {
       "company": "JumpCloud",
