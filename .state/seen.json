@@ -1776,6 +1776,15 @@
       "title": "Developer Advocate (Germany)",
       "url": "https://www.arbeitnow.com/jobs/companies/adaptyio/remote-developer-advocate-germany-439959"
     },
+    "discovery:global:34891dcb336961c0590c": {
+      "company": "NVIDIA",
+      "eligible": false,
+      "fingerprint": "b50627caeb0bbd4db73025cd",
+      "first_seen_at": "2026-12-04T17:17:19+00:00",
+      "last_seen_at": "2026-12-04T17:17:19+00:00",
+      "title": "Media and Entertainment Product Marketing Intern \u2013 Summer 2027",
+      "url": "https://himalayas.app/companies/nvidia/jobs/media-and-entertainment-product-marketing-intern-summer-2027"
+    },
     "discovery:global:34b6ee1e7ffddc16daf5": {
       "company": "ElevenLabs",
       "eligible": false,
@@ -11676,9 +11685,9 @@
     "lever:JumpCloud:c951223276405a482d5f": {
       "company": "JumpCloud",
       "eligible": false,
-      "fingerprint": "ca9005227560b9600896f143",
+      "fingerprint": "f8efb76f4fd7de745b78bd3c",
       "first_seen_at": "2026-11-14T14:47:15+00:00",
-      "last_seen_at": "2026-12-04T17:02:22+00:00",
+      "last_seen_at": "2026-12-04T17:17:19+00:00",
       "title": "Senior Mobile Software Engineer (Android), Identity & Security - India",
       "url": "https://jobs.lever.co/jumpcloud/f6cf0d3c-f5f0-4140-9b47-36849bba00eb/apply"
     },
