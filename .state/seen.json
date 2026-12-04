@@ -5435,9 +5435,9 @@
     "discovery:global:dfd28d9f06dd069f8323": {
       "company": "OKX",
       "eligible": false,
-      "fingerprint": "5079fb570b6e374ac1ba615d",
+      "fingerprint": "c9e7fbc0806e73efa0dc8dba",
       "first_seen_at": "2026-12-04T13:02:21+00:00",
-      "last_seen_at": "2026-12-04T13:02:21+00:00",
+      "last_seen_at": "2026-12-04T14:02:17+00:00",
       "title": "Senior Social Media Manager/Global Social Media Lead",
       "url": "https://startup.jobs/senior-social-media-manager-global-social-media-lead-okx-10944996?utm_source=rss&utm_medium=feed&utm_campaign=remote"
     },
@@ -9148,6 +9148,15 @@
       "last_seen_at": "2026-11-03T16:42:16+00:00",
       "title": "Senior Partner Enterprise Sales Representative",
       "url": "https://www.sentinelone.com/jobs/?gh_jid=7997283003"
+    },
+    "greenhouse:SentinelOne:6b2121e309d46782c1aa": {
+      "company": "SentinelOne",
+      "eligible": false,
+      "fingerprint": "70caff937faa6d313e216734",
+      "first_seen_at": "2026-12-04T14:02:17+00:00",
+      "last_seen_at": "2026-12-04T14:02:17+00:00",
+      "title": "Senior Solutions Engineer (Bangalore)",
+      "url": "https://www.sentinelone.com/jobs/?gh_jid=8207970003"
     },
     "greenhouse:SentinelOne:6b5f689d7df2ca29fd90": {
       "company": "SentinelOne",
