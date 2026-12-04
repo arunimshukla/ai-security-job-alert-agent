@@ -2568,6 +2568,15 @@
       "title": "Product Marketing Associate",
       "url": "https://himalayas.app/companies/mcgraw-hill/jobs/product-marketing-associate"
     },
+    "discovery:global:588f229dcfef54b58bef": {
+      "company": "OKX",
+      "eligible": false,
+      "fingerprint": "cdd3cea5e06171ff5e24ee00",
+      "first_seen_at": "2026-12-04T14:17:22+00:00",
+      "last_seen_at": "2026-12-04T14:17:22+00:00",
+      "title": "Global Social Media Lead",
+      "url": "https://remotefirstjobs.com/companies/okx/jobs/global-social-media-lead-893747"
+    },
     "discovery:global:5977e62bdfff0de8742d": {
       "company": "ProviPanda GmbH",
       "eligible": false,
@@ -4081,6 +4090,15 @@
       "title": "Solutions Marketing Lead",
       "url": "https://startup.jobs/solutions-marketing-lead-notable-10911410?utm_source=rss&utm_medium=feed&utm_campaign=remote"
     },
+    "discovery:global:a80fa0f825407445c69a": {
+      "company": "Parse Biosciences",
+      "eligible": false,
+      "fingerprint": "42bb17c2f99ab8f96955d2b9",
+      "first_seen_at": "2026-12-04T14:17:22+00:00",
+      "last_seen_at": "2026-12-04T14:17:22+00:00",
+      "title": "Product Marketing Manager (Remote)",
+      "url": "https://remotefirstjobs.com/companies/parse-biosciences/jobs/product-marketing-manager-remote-893773"
+    },
     "discovery:global:a82b1c70bd0ef55daf87": {
       "company": "2100 NVIDIA USA",
       "eligible": false,
@@ -4350,6 +4368,15 @@
       "last_seen_at": "2026-11-07T19:02:17+00:00",
       "title": "Developer Advocate",
       "url": "https://startup.jobs/developer-advocate-yugabyte-2-10712878?utm_source=rss&utm_medium=feed&utm_campaign=remote"
+    },
+    "discovery:global:b36a6b22060e584d6707": {
+      "company": "OKX",
+      "eligible": false,
+      "fingerprint": "33185aea78c08e3470ec3187",
+      "first_seen_at": "2026-12-04T14:17:22+00:00",
+      "last_seen_at": "2026-12-04T14:17:22+00:00",
+      "title": "Senior Social Media Manager/Global Social Media Lead",
+      "url": "https://jobicy.com/jobs/167407-senior-social-media-manager-global-social-media-lead"
     },
     "discovery:global:b38bac844eec9370f020": {
       "company": "Grafana Labs",
@@ -8140,6 +8167,15 @@
       "last_seen_at": "2026-11-03T16:42:16+00:00",
       "title": "Principal AI Engineering Architect",
       "url": "https://www.sentinelone.com/jobs/?gh_jid=7551201003"
+    },
+    "greenhouse:SentinelOne:1cae2edc9af655a7cc1a": {
+      "company": "SentinelOne",
+      "eligible": false,
+      "fingerprint": "899b3414201f51b014363e20",
+      "first_seen_at": "2026-12-04T14:17:22+00:00",
+      "last_seen_at": "2026-12-04T14:17:22+00:00",
+      "title": "Staff Technical Project Manager",
+      "url": "https://www.sentinelone.com/jobs/?gh_jid=8225435003"
     },
     "greenhouse:SentinelOne:1ce3f32e36db4269ab4c": {
       "company": "SentinelOne",
