@@ -2230,9 +2230,9 @@
     "discovery:global:48715d1ebc353981e426": {
       "company": "Pulse iD",
       "eligible": false,
-      "fingerprint": "28718704871684b7692f9cf3",
+      "fingerprint": "2a481e23dbbee9a0169cd86c",
       "first_seen_at": "2026-12-03T04:32:20+00:00",
-      "last_seen_at": "2026-12-04T20:32:20+00:00",
+      "last_seen_at": "2026-12-04T21:32:36+00:00",
       "title": "Regional Marketing Communications Manager \u00e2\u0080\u0093 GCC",
       "url": "https://remoteOK.com/remote-jobs/remote-regional-marketing-communications-manager-gcc-pulse-id-1138439"
     },
@@ -2473,9 +2473,9 @@
     "discovery:global:511e403712fa8fc906d3": {
       "company": "\u00c5\u008cURA",
       "eligible": false,
-      "fingerprint": "ecbbdefa9619d894bfd6ab03",
+      "fingerprint": "767188ec222db0dbb456a293",
       "first_seen_at": "2026-12-03T18:32:22+00:00",
-      "last_seen_at": "2026-12-04T20:32:20+00:00",
+      "last_seen_at": "2026-12-04T21:32:36+00:00",
       "title": "Senior Product Marketing Manager",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-oura-1138467"
     },
@@ -11575,6 +11575,15 @@
       "title": "Senior Software Engineer, Authorization - India",
       "url": "https://jobs.lever.co/jumpcloud/0c72f8ee-8074-4d46-ba36-5217fba8cfa6/apply"
     },
+    "lever:JumpCloud:46829ac6201a98d23c18": {
+      "company": "JumpCloud",
+      "eligible": false,
+      "fingerprint": "1aaefd55459bb3f30e71faf4",
+      "first_seen_at": "2026-12-04T21:32:36+00:00",
+      "last_seen_at": "2026-12-04T21:32:36+00:00",
+      "title": "Engineering Manager, Privileged Access Management (PAM) - India",
+      "url": "https://jobs.lever.co/jumpcloud/828ca670-fdab-4b79-91ef-8995db298a19/apply"
+    },
     "lever:JumpCloud:4ad347fd410782dfccad": {
       "company": "JumpCloud",
       "eligible": false,
@@ -11709,6 +11718,15 @@
       "last_seen_at": "2026-12-01T15:02:18+00:00",
       "title": "Sales Enablement Manager - Mexico",
       "url": "https://jobs.lever.co/jumpcloud/cc1cd8b4-5ff0-4f8e-89d9-be512785d74e/apply"
+    },
+    "lever:JumpCloud:98529f8773e0c10e2305": {
+      "company": "JumpCloud",
+      "eligible": false,
+      "fingerprint": "9851ef4004ccd177d90d3d4f",
+      "first_seen_at": "2026-12-04T21:32:36+00:00",
+      "last_seen_at": "2026-12-04T21:32:36+00:00",
+      "title": "Staff Software Engineer, Identity & AI Platform- India",
+      "url": "https://jobs.lever.co/jumpcloud/b8ed1bf7-4a73-4a10-9e4f-a9d95bf520f2/apply"
     },
     "lever:JumpCloud:9ab9c8d8354333f7dd6a": {
       "company": "JumpCloud",
