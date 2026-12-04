@@ -167,9 +167,9 @@
     "ashby:Harmonic Security:4c7f81a64d7f488d4da1": {
       "company": "Harmonic Security",
       "eligible": false,
-      "fingerprint": "6829940adb44ca7660f52161",
+      "fingerprint": "ff954d9d36dc1123dea81b24",
       "first_seen_at": "2026-11-03T16:42:16+00:00",
-      "last_seen_at": "2026-11-03T16:42:16+00:00",
+      "last_seen_at": "2026-12-04T00:02:18+00:00",
       "title": "Deployment Engineer",
       "url": "https://jobs.ashbyhq.com/harmonic-security-inc/12fff564-5ec2-458b-b2b5-ccf4f9d7eb80/application"
     },
@@ -5746,6 +5746,15 @@
       "last_seen_at": "2026-11-20T21:02:15+00:00",
       "title": "Product Marketing Manager",
       "url": "https://startup.jobs/product-marketing-manager-buildkite-company-10833080?utm_source=rss&utm_medium=feed&utm_campaign=remote"
+    },
+    "discovery:global:fa0ab1858b7c6b5489be": {
+      "company": "AKQA",
+      "eligible": false,
+      "fingerprint": "50d1b76e883ad58fb1610862",
+      "first_seen_at": "2026-12-04T00:02:18+00:00",
+      "last_seen_at": "2026-12-04T00:02:18+00:00",
+      "title": "Associate Content Strategy Director - Freelance",
+      "url": "https://remotefirstjobs.com/companies/akqa/jobs/associate-content-strategy-director-freelance-893158"
     },
     "discovery:global:fbdb32d23ecd0ea6ecb6": {
       "company": "Pendo",
