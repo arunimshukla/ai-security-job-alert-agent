@@ -1794,6 +1794,15 @@
       "title": "Senior Developer Advocate",
       "url": "https://jobicy.com/jobs/159750-senior-developer-advocate"
     },
+    "discovery:global:373813e9423b93e0f3f9": {
+      "company": "Cellebrite",
+      "eligible": false,
+      "fingerprint": "42ffafa56e6df53013e1af42",
+      "first_seen_at": "2026-12-04T11:17:17+00:00",
+      "last_seen_at": "2026-12-04T11:17:17+00:00",
+      "title": "Product Marketing Manager",
+      "url": "https://himalayas.app/companies/cellebrite/jobs/product-marketing-manager"
+    },
     "discovery:global:376c86f29b28b992fc0c": {
       "company": "Glossier, Inc.",
       "eligible": false,
@@ -4143,6 +4152,15 @@
       "last_seen_at": "2026-11-26T16:02:15+00:00",
       "title": "Director, Product Marketing",
       "url": "https://startup.jobs/director-product-marketing-rapidsos-2-10886366?utm_source=rss&utm_medium=feed&utm_campaign=remote"
+    },
+    "discovery:global:ac9171f9c25776c7b03c": {
+      "company": "Dropbox",
+      "eligible": false,
+      "fingerprint": "256eb9ffe86d9e4d6580d972",
+      "first_seen_at": "2026-12-04T11:17:17+00:00",
+      "last_seen_at": "2026-12-04T11:17:17+00:00",
+      "title": "Developer Marketing Manager, Campaigns & Ecosystem",
+      "url": "https://himalayas.app/companies/dropbox/jobs/developer-marketing-manager-campaigns-ecosystem-3413002710"
     },
     "discovery:global:acfac563fdfbf4421528": {
       "company": "Edwards Lifesciences",
@@ -11213,9 +11231,9 @@
     "html:Arcanna.ai:766f9bb9831f85bd8508": {
       "company": "Arcanna.ai",
       "eligible": false,
-      "fingerprint": "954347abb4d03a8da455550c",
+      "fingerprint": "879815e51c0e9991c67da306",
       "first_seen_at": "2026-11-03T16:42:16+00:00",
-      "last_seen_at": "2026-11-24T14:47:15+00:00",
+      "last_seen_at": "2026-12-04T11:17:17+00:00",
       "title": "Technical Product Marketing Manager Remote",
       "url": "https://arcanna.ai/jobs/technical-product-marketing-manager"
     },
