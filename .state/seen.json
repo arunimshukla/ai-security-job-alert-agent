@@ -2974,6 +2974,15 @@
       "title": "Social media advertisers wanted in Jordan!",
       "url": "https://remotefirstjobs.com/companies/tester-work/jobs/social-media-advertisers-wanted-in-jordan-879249"
     },
+    "discovery:global:45e4fb5b6844a6ac9901": {
+      "company": "MEDFAR",
+      "eligible": false,
+      "fingerprint": "45cc4f6b41b23b7417731847",
+      "first_seen_at": "2026-12-05T08:32:16+00:00",
+      "last_seen_at": "2026-12-05T08:32:16+00:00",
+      "title": "Product Marketing Manager",
+      "url": "https://remotefirstjobs.com/companies/medfar/jobs/product-marketing-manager-894389"
+    },
     "discovery:global:45fa84fe3c3dd7214770": {
       "company": "Grafana Labs",
       "eligible": false,
@@ -3031,9 +3040,9 @@
     "discovery:global:48715d1ebc353981e426": {
       "company": "Pulse iD",
       "eligible": false,
-      "fingerprint": "1cd760cdd63dbf8c53aa14b7",
+      "fingerprint": "9d644049b433ae5a7dec3e77",
       "first_seen_at": "2026-12-03T04:32:20+00:00",
-      "last_seen_at": "2026-12-05T07:32:17+00:00",
+      "last_seen_at": "2026-12-05T08:32:16+00:00",
       "title": "Regional Marketing Communications Manager \u00e2\u0080\u0093 GCC",
       "url": "https://remoteOK.com/remote-jobs/remote-regional-marketing-communications-manager-gcc-pulse-id-1138439"
     },
@@ -3283,9 +3292,9 @@
     "discovery:global:511e403712fa8fc906d3": {
       "company": "\u00c5\u008cURA",
       "eligible": false,
-      "fingerprint": "2ace84fff83b10a6a870cc0a",
+      "fingerprint": "e42b0f003b160c2d530a9e99",
       "first_seen_at": "2026-12-03T18:32:22+00:00",
-      "last_seen_at": "2026-12-05T07:32:17+00:00",
+      "last_seen_at": "2026-12-05T08:32:16+00:00",
       "title": "Senior Product Marketing Manager",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-oura-1138467"
     },
@@ -5792,6 +5801,15 @@
       "last_seen_at": "2026-11-08T11:47:13+00:00",
       "title": "Senior Product Marketing Manager, CPQ",
       "url": "https://remotefirstjobs.com/companies/pandadoc/jobs/senior-product-marketing-manager-cpq-880840"
+    },
+    "discovery:global:c9647040da4e3fe0a046": {
+      "company": "Vultr",
+      "eligible": false,
+      "fingerprint": "3fd9eb143d054433bf68faca",
+      "first_seen_at": "2026-12-05T08:32:16+00:00",
+      "last_seen_at": "2026-12-05T08:32:16+00:00",
+      "title": "Software Engineer, Developer Relations",
+      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-developer-relations-vultr-1138556"
     },
     "discovery:global:c9cbec17d052c0b723c7": {
       "company": "Creative Fabrica",
