@@ -242,8 +242,8 @@
     },
     {
       "name": "Abnormal Security",
-      "type": "greenhouse",
-      "board": "abnormalsecurity",
+      "type": "ashby",
+      "board": "abnormal.ai",
       "priority": 18
     },
     {
