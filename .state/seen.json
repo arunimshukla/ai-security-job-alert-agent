@@ -20,6 +20,762 @@
   ],
   "initialized": true,
   "seen": {
+    "ashby:Abnormal Security:0052503f81f291852903": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "e5a6db246646ed45f6d5d54e",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Customer Success Manager, Enterprise (Florida)",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/09ebf898-5ec4-4d22-9bff-1531b75ac481/application"
+    },
+    "ashby:Abnormal Security:06fad393966fd9964b6c": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "0d781837276e2e8b2999e674",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Sr. Product Marketing Manager - AI Detection and Response",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/026bc796-fad5-40e2-9986-b8ec43d8d2ed/application"
+    },
+    "ashby:Abnormal Security:095811334aaa191b21ad": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "41e2d2c9c8629470646fe045",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Integrated Marketing Manager, Global Programs",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/424f64f9-62c4-4195-8c1a-cf8267062b3f/application"
+    },
+    "ashby:Abnormal Security:0c74d36ba04358be6a50": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "c5605b356a51262895db8400",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Senior Software Engineer - Insider Risk",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/002e4274-6e91-44bf-bc59-afe22a17b971/application"
+    },
+    "ashby:Abnormal Security:0cc8156833b14a7441db": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "aeb7e26c5244a404b717f9fa",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Enterprise Account Executive - Japan",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/9e78304e-2f23-4f2e-a5b4-a20902127987/application"
+    },
+    "ashby:Abnormal Security:0d8394a3d7c770430979": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "1a0b276d9cb8f3e9e7d9ad78",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Director, Professional Services",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/3a6581a1-a7e7-4851-8ed6-91e8d7997841/application"
+    },
+    "ashby:Abnormal Security:101678454bb5ffa1c865": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "86d8dfe4ec2579cfe062bf58",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Software Engineer - Backend - Behavioral Security Products",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/a412844b-f0c5-4ef9-98bc-8e8414da99c2/application"
+    },
+    "ashby:Abnormal Security:1237d71dbc0b33f5081e": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "16a2f47b35a4d18363563fdf",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "AI Security Sales Executive, Southeast",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/bfd4c803-9e1d-480b-934d-691abe588fdf/application"
+    },
+    "ashby:Abnormal Security:1ded6e738ce584be6751": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "1b6f641c402fd5d75560c969",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Product Marketing Manager",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/a55c6f94-d339-4a15-844c-d5abe77c0b5e/application"
+    },
+    "ashby:Abnormal Security:22f5f282cacce0e61957": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "2808f1a13d5371bba4f91d45",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Enterprise Platform Engineer, EMEA",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/f3e66c67-06bc-4e5f-96aa-61bd849f6935/application"
+    },
+    "ashby:Abnormal Security:24d61f5a7d8eaa3e2169": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "6c7435cf8b17b36b62c7689e",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Enterprise Account Executive",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/c44f077d-d520-4d45-b4e9-355871ff94af/application"
+    },
+    "ashby:Abnormal Security:27bc783258da6119478c": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "9b71958fd091b9e656ff5011",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Enterprise Account Executive - Chicago",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/a5a063af-771c-4214-a87d-c9f99c34d477/application"
+    },
+    "ashby:Abnormal Security:313225c7a6138bc515b3": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "d5e9a2aacd51b5d80adc6c9a",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "SDR Manager - APJ",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/3a69c0a8-a46c-44cd-bfeb-44b859776796/application"
+    },
+    "ashby:Abnormal Security:32c5a0801d519a01890a": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "ff8c60fec96428264588d4f1",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Application Security Engineer II",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/50f17f12-6249-4282-b544-5ac9ee1461a6/application"
+    },
+    "ashby:Abnormal Security:35937b8e256990421df3": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "df5e6d6ab0f7dd24ed27ff94",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Senior Director, Field Operations",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/f74cd520-13c3-453e-962c-1105a7f09ea9/application"
+    },
+    "ashby:Abnormal Security:380a5e2f2a3ac095251c": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "e9ecca7cbf82c8510e9ffa1e",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Strategic Events Specialist, EMEA",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/644f09d9-ef80-4d90-9249-87d280287d50/application"
+    },
+    "ashby:Abnormal Security:3849cf3d56fb627352d3": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "9f7a14a9ba02f662c4b5e745",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Machine Learning Engineer 1",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/67928e29-b6f5-41f1-bd7b-d794b574292a/application"
+    },
+    "ashby:Abnormal Security:399a12cc5cdf1b562c84": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "62b6195418847e1a07f9316e",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Solutions Architect, EMEA",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/4dffcce0-ca35-49d3-8eb8-a30906dec826/application"
+    },
+    "ashby:Abnormal Security:3c0cef490bb50b001b94": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "3b5351658fdb4ab5a26049db",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Professional Services Consultant, Brazil (English & Spanish)",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/e8b7ff90-d33f-4d35-b281-e8ca80dfbf29/application"
+    },
+    "ashby:Abnormal Security:46b659c5779b74ced54c": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "e846808f9b72d71c81626eeb",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Channel Enablement Manager",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/87d7b6cc-5bfb-4b8b-be92-08dc29be0d06/application"
+    },
+    "ashby:Abnormal Security:4920c776e0c09e715892": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "29529fd903bb1d964fb78935",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Enterprise Account Executive, New England",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/34ac5fcf-3c4e-41b5-a01f-88cd0732843a/application"
+    },
+    "ashby:Abnormal Security:4923802b65d419007955": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "e60531509df04a66ee2940db",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Enterprise Account Executive",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/eb7cb52a-aa9d-46b4-a900-759f72223427/application"
+    },
+    "ashby:Abnormal Security:4d63efbdc18e629c8574": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "969e1f4f00e09f855b656054",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Staff Software Engineer - MPP Growth",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/452ba815-57b6-4221-853a-f12909684075/application"
+    },
+    "ashby:Abnormal Security:50e2168779b69b4d8135": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "4398c9c66e221666af19fc12",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Enterprise Account Executive",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/32d11b8d-a464-41da-af85-d0609fe48272/application"
+    },
+    "ashby:Abnormal Security:526d44da77f3e235b5c2": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "2ae6dd4a0df449402805e746",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Software Engineer 2 - Development Infrastructure",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/3028f557-6064-4796-9964-c93be403d2d4/application"
+    },
+    "ashby:Abnormal Security:52c6d0be8dfebefb9bf5": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "7dc51af9317f9a661761bb8f",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Senior Customer Trust Analyst, EMEA",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/ad78ced1-61e0-4f70-87fe-0d116427c4d5/application"
+    },
+    "ashby:Abnormal Security:54a69e52ba51b68c8942": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "961ad5f66f0bd230cc4a2e3e",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Senior Software Engineer - Full Stack - Portal Platform",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/90821c61-131f-4767-9345-11b7847953e1/application"
+    },
+    "ashby:Abnormal Security:54f2c6714c77d825aef0": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "9bbd92168abc8c5cc11af66c",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Sales Development Representative, German Speaking",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/21de7d44-e86b-49f2-aadd-3a4ffa9eb197/application"
+    },
+    "ashby:Abnormal Security:568bde63fecff8a8311b": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "ea720097ec5f89b6414070a6",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Head of AI Security",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/0a886b54-455a-44bc-af44-a7ab8221fdfa/application"
+    },
+    "ashby:Abnormal Security:5945ba634cb473c52179": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "16136ff48d17974de042da04",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Strategic Alliances Manager",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/53f1fa22-5ad4-420c-bdaa-014da6caf6f4/application"
+    },
+    "ashby:Abnormal Security:5b969e853fabd82f31ab": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "62c8e463861fb9b77c4ea1f2",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "SDR Manager - APJ",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/9592c05f-e6b5-4e03-9dfb-736ea0db48ed/application"
+    },
+    "ashby:Abnormal Security:5efc1a3d9b740662e08f": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "3d47195fa8562207839a1f83",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Director, Customer Success - Public Sector",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/298ceda0-9cc4-4fd9-871e-0994e298f32b/application"
+    },
+    "ashby:Abnormal Security:5fb023f6778ed592944c": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "62e460ab3e20df5098fefb41",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Senior Customer Success Manager",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/49857e20-aba0-4874-9bdf-285d76be92cf/application"
+    },
+    "ashby:Abnormal Security:655e0527fd2515058a31": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "5348109a9ad175be7cea8e73",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Technical Support Engineer",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/1aa7ebb3-61de-4709-b45f-3ba104e4c6c3/application"
+    },
+    "ashby:Abnormal Security:6dddbc57dfeac9a0bc1a": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "27295c830a10a14b47c23c84",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Senior Strategic Events Manager",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/97a935d3-9766-48ac-8b48-1a578ce2cfa6/application"
+    },
+    "ashby:Abnormal Security:6e1e2345ecfa3060cf06": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "006329573ab1cd6f95add948",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "People Program Manager",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/ac5b9b01-431c-43d8-8b8d-16c8720a3261/application"
+    },
+    "ashby:Abnormal Security:6e767047c33033b06868": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "8c8eceec5ee93eccf224a79a",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Senior Software Engineer - Backend (ISPM)",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/7cde31c3-bd21-4cdb-82c3-d39fc8e8ef9a/application"
+    },
+    "ashby:Abnormal Security:71ad10bc4aac9c1aadbf": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "b7f878a9477cbc47eb58e2ab",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Mid-Market Sales Manager, France & Benelux",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/932d2366-0651-4d96-895a-e20cb0a771c5/application"
+    },
+    "ashby:Abnormal Security:7f12e2378f2cc0636011": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "9a430ce959b6b9c0d362b8da",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Sales Development Representative",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/777555df-8acb-4157-beae-5fe21991b21d/application"
+    },
+    "ashby:Abnormal Security:81a9d798d11e4e2a9186": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "de9aa3810802a098b7171476",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Enterprise Account Executive",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/750e8514-df7d-4045-bab4-3a6f43930fb9/application"
+    },
+    "ashby:Abnormal Security:85a329e658e55c05be66": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "3d82ba042fb9507519537949",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Area Vice President, West/South Central",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/70321294-dde1-401c-bd3f-c14648a70dae/application"
+    },
+    "ashby:Abnormal Security:896eb91fa4442ca0712e": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "d8e0d5eb48c288b9d61589e8",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Sales Development Representative, Dutch Speaking",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/fa79e3fd-a38f-4ae1-a45a-4a5434f58ca1/application"
+    },
+    "ashby:Abnormal Security:8c52abc992437203fbe3": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "54091437781a0fc74e39a44a",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Customer Success Manager, Enterprise (Missouri Valley)",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/afa35a6c-1d6e-4dc2-87bc-432a7f89f475/application"
+    },
+    "ashby:Abnormal Security:8e0fea109797060ebd9a": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "cfa4e5f55541a91c04019127",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "AI Security Sales Executive",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/671947f0-4ce8-473a-b2fd-a5e63d9aed70/application"
+    },
+    "ashby:Abnormal Security:8ec706a9b0fe5550e0cf": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "5a09f19bb7d2e22079bf90f8",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Software Engineer I - Backend",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/cc2d1216-dd9f-418b-83a7-1233b35c6d37/application"
+    },
+    "ashby:Abnormal Security:8f8b7e94da5de4956487": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "e4be7a0087a71be85272efb9",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "AI Security Sales Executive, Northeast",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/1c06ebe3-6146-458e-95f8-56f54e4204f6/application"
+    },
+    "ashby:Abnormal Security:957eb4b52c4ea05f6d82": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "d26b5f6917898a92ca9e6ae1",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "AI Security Sales Executive, TOLA",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/4c5988a4-ecc5-46bb-85eb-5cf7a1d9682a/application"
+    },
+    "ashby:Abnormal Security:96257b1f6f143217c4b5": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "4c5faae1196543e3560faa8e",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Data Strategy Operations Manager",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/22a40425-1eca-4c88-87b7-2916f2b1a906/application"
+    },
+    "ashby:Abnormal Security:966fca183b4ca0649753": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "3d04ce589014b3eb5d2ef921",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Solutions Architect, EMEA",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/d60dea1a-a10e-4f9d-bc04-41180f65eba9/application"
+    },
+    "ashby:Abnormal Security:9b4d7e70cab4f0c6d3e4": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "cb3aa0c1d47165eb22ec1589",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Senior Technical Marketing Manager",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/b22001f0-1eb0-4851-a52c-c628cb5245eb/application"
+    },
+    "ashby:Abnormal Security:a0dc03a8015d7349a97a": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "5606b3a4f6d4df158f3f21b1",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Principal, Pricing & Packaging",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/be11aac4-15ea-49b9-8874-47fbb66a35e2/application"
+    },
+    "ashby:Abnormal Security:a4774eab1fbb6169e7e5": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "ad4388c9ceafd5541090c6b0",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Director, Enterprise Sales",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/c77ad66a-0dbb-4737-ace4-d858ad251bd6/application"
+    },
+    "ashby:Abnormal Security:a8937438d185d0c2b704": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "19a10533fcb91c6f61f544cc",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Tech Lead Manager - Product Engineering (Identity Security)",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/09b14914-cd3a-48f0-9ad5-1d82f381a2d6/application"
+    },
+    "ashby:Abnormal Security:a93e77144a1a1b66d18b": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "78f7fd1e987906f030bdfeca",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Vice President, Global Channel Sales",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/9f5c21fe-4281-44f2-9991-19b8176b2490/application"
+    },
+    "ashby:Abnormal Security:a9783468385d6864e5aa": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "d6edef5f5f32573a36d4c63a",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Strategic Events Specialist, EMEA",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/19734480-c72a-472a-959a-83a002f3bfa6/application"
+    },
+    "ashby:Abnormal Security:aa9bb1ff6dcd2060a7a7": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "59dd42c2a1900990b0f29024",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Senior Customer Success Manager",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/2b8ee25e-20bc-4405-8b05-83093bc29569/application"
+    },
+    "ashby:Abnormal Security:abd8ab62f20d7d746925": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "1eab08886b492538fde19545",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "MidMarket Sales Engineer - Ohio Valley",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/da241193-980e-4622-a301-22c8185f6ed1/application"
+    },
+    "ashby:Abnormal Security:ace9998003c4f13211d4": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "99ab0d585e59867e97c7ac86",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Sales Development Representative, German Speaking",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/702a4ff0-6241-4e1a-a49a-3516917d9999/application"
+    },
+    "ashby:Abnormal Security:ad8906445325e0ef1c26": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "6ba7ffe8c6551add61c83fd7",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Senior Director, Global Enablement",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/36e75a18-1d73-495a-a2a6-0f8a33448bf6/application"
+    },
+    "ashby:Abnormal Security:af7471e61e9be11ef6a9": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "c79bf6c5826bfb29162559f5",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Regional Sales Director (Northwest)",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/d3d3825b-25f0-4144-9d97-5de4d4ad92f8/application"
+    },
+    "ashby:Abnormal Security:b1902c861acebb8d80ec": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "7f1124d2ab1e3382958cdb25",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "AI Security Sales Executive, Public Sector",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/94723e93-aafa-48de-971e-cac04902acd4/application"
+    },
+    "ashby:Abnormal Security:b2b27c6dd5ccc7d9f1aa": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "53ca797a6748442edb2eac74",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Compliance Trust Analyst",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/941188aa-5651-4ea3-8014-64cac757fdc6/application"
+    },
+    "ashby:Abnormal Security:b7af668a0a3662796199": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "59ae07c7ac1c4b76d088019a",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Software Engineer II, Attack Detection",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/8338ecba-e2ed-4929-bafd-a5b425960be0/application"
+    },
+    "ashby:Abnormal Security:b7c79126b020a8458995": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "704266b1d627c6cc76b972bf",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "AI Security Sales Executive, Bay Area",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/c721dd99-5b53-4532-9687-e7683bca4a49/application"
+    },
+    "ashby:Abnormal Security:ba3278129bff14ad8227": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "1aa4763433aca923c482bd97",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Software Engineer 2 - ADEX",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/f64f7321-f6f2-4934-b1f2-1536c56a3e0f/application"
+    },
+    "ashby:Abnormal Security:ba57b946c5335600b327": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "2d4cbf088da3f0bf573d1e52",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Revenue Marketing Manager - TOLA/Missouri Valley",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/91ebf245-e4d1-450a-af73-0baf16920220/application"
+    },
+    "ashby:Abnormal Security:bdb046b20ddc97b32a02": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "95cc93c5da2bf884899e18a8",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "L1 Technical Support Engineer (Spanish-Speaking)",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/c72e7f54-f788-4ea6-a7db-cc1a5db7234c/application"
+    },
+    "ashby:Abnormal Security:c21967a2e576fcaf663f": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "e030221fe9ca25d01e89c075",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Software Engineer 1 - Cloud Infrastructure",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/69bec2b3-4b38-4669-9fd8-4b19053321a6/application"
+    },
+    "ashby:Abnormal Security:c2d5e5997150eea99fe6": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "815fd4b0b2c105a7b38eda0b",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "AI Security Sales Executive, North Central",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/4bece25f-3078-407b-b803-9a4db7a378e2/application"
+    },
+    "ashby:Abnormal Security:ca0926baed699be65546": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "6c583d5c807a6ee145362193",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Threat Researcher",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/d02e5029-32e6-4135-93f3-21df1860702d/application"
+    },
+    "ashby:Abnormal Security:caae250d7411c49834ce": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "4e1a62532e510fa758982739",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Senior Software Engineer - Multi-Product Platform",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/b7d4b024-df4b-4a9d-9e0b-d2ed458b8cbb/application"
+    },
+    "ashby:Abnormal Security:cdefa832b1c7d9f9f727": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "dd916dfb628a0cbed06effde",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Senior Software Engineer - Message Security Detection",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/f12aa0c1-d02c-4c23-bac2-738f27562e28/application"
+    },
+    "ashby:Abnormal Security:e2223689328cb8be7718": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "db9672beac5b4c1f7e717938",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "AI Security Sales Executive",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/6e1b5ea5-2e14-4c3f-aa15-8f511965ff65/application"
+    },
+    "ashby:Abnormal Security:e61513a65157ffb3484a": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "f9495b055c3745447b184b2e",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Senior Software Engineer - Behavioral Security Products",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/a398abc9-0072-4080-812f-db9c2092ad32/application"
+    },
+    "ashby:Abnormal Security:e79717eb84871d2ba9cd": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "4a4fa7c088b12caa205e43d8",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Sales Development Representative, Middle East Market",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/4bdc8e85-359a-4bec-8643-b7e7789beca2/application"
+    },
+    "ashby:Abnormal Security:ea7f06ea5989e9aeeba1": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "fd6042583d479b667ec693f6",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Sales Development Representative, Dutch Speaking",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/a940f2e5-5b26-4050-aee2-54664101a593/application"
+    },
+    "ashby:Abnormal Security:ecf7e844a444bf0add36": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "246d4e9a6c8e12599c5a88b8",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Senior Manager, Revenue Marketing (PubSec)",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/77f06ac4-823e-48b6-b03c-9fede995e05c/application"
+    },
+    "ashby:Abnormal Security:ed50224ac99b5e6f557a": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "f42e4c9633b737330e40cc39",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Major Account Executive - NYC/New Jersey",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/283817e4-7422-4b71-8182-0882d393b3e2/application"
+    },
+    "ashby:Abnormal Security:f058f5de3a226ec62234": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "dc04de2d1a87151e8199c533",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Art Director",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/4d4c4f9e-0810-455b-946e-be79b301d686/application"
+    },
+    "ashby:Abnormal Security:f356790165b1ae208b06": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "201a6838301b9716fb1abfe4",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Sales Development Representative, Middle East Market",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/b34de994-52eb-4a23-9163-34eb8633b697/application"
+    },
+    "ashby:Abnormal Security:f363a854490f5788b77f": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "d8dd8376dd70f0f5314d4a11",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Director of Security Engineering",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/15f55363-9e1f-46fd-b6f5-0ef07bee01ba/application"
+    },
+    "ashby:Abnormal Security:f702d1af34ac335638d6": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "fba243ef6fa1a2d1572540ec",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Senior Product Marketing Manager - Core Products",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/529b1673-92e1-43e7-ba8f-eb9d1a0a1cea/application"
+    },
+    "ashby:Abnormal Security:fd4b2f36b7f4329d5894": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "b74fbca49f94f8aaf0d3e23d",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Enterprise Account Executive (Philadelphia)",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/9b834c63-fd04-4583-9f86-4ddf466d155b/application"
+    },
+    "ashby:Abnormal Security:fd7b71966e7966cc132c": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "ce08ce31ffdae948cf831c35",
+      "first_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "title": "Senior Product Manager - Cloud Email Security",
+      "url": "https://jobs.ashbyhq.com/abnormal.ai/365e5443-80f1-4261-8dd5-eaab8f6a1370/application"
+    },
     "ashby:Cracken:1724563d966c0b483f10": {
       "company": "Cracken",
       "eligible": false,
