@@ -3122,9 +3122,9 @@
     "discovery:global:44cc4c28930647e888af": {
       "company": "Clera",
       "eligible": false,
-      "fingerprint": "0acb37b4f59ac343aad068ad",
+      "fingerprint": "0f5b0fcb6dcb71209297875d",
       "first_seen_at": "2026-12-07T00:32:16+00:00",
-      "last_seen_at": "2026-12-07T21:32:22+00:00",
+      "last_seen_at": "2026-12-07T22:32:18+00:00",
       "title": "Developer Relations",
       "url": "https://remoteOK.com/remote-jobs/remote-developer-relations-clera-1138631"
     },
@@ -11626,6 +11626,15 @@
       "last_seen_at": "2026-11-03T16:42:16+00:00",
       "title": "Senior Big Data Engineer - Security Research / Detection",
       "url": "https://www.sentinelone.com/jobs/?gh_jid=8002268003"
+    },
+    "greenhouse:SentinelOne:a7ab72d93dcc50d9c74a": {
+      "company": "SentinelOne",
+      "eligible": false,
+      "fingerprint": "fc93c6f4b1d060e255da24db",
+      "first_seen_at": "2026-12-07T22:32:18+00:00",
+      "last_seen_at": "2026-12-07T22:32:18+00:00",
+      "title": "Services Renewals Specialist, Client Development (East)",
+      "url": "https://www.sentinelone.com/jobs/?gh_jid=8222700003"
     },
     "greenhouse:SentinelOne:a89a0f5f2ea827db4a82": {
       "company": "SentinelOne",
