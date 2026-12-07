@@ -3094,9 +3094,9 @@
     "discovery:global:44cc4c28930647e888af": {
       "company": "Clera",
       "eligible": false,
-      "fingerprint": "1ad220348402b66f5bff3747",
+      "fingerprint": "c8c7f215dc5544774cd55f08",
       "first_seen_at": "2026-12-07T00:32:16+00:00",
-      "last_seen_at": "2026-12-07T18:32:17+00:00",
+      "last_seen_at": "2026-12-07T19:34:41+00:00",
       "title": "Developer Relations",
       "url": "https://remoteOK.com/remote-jobs/remote-developer-relations-clera-1138631"
     },
@@ -10243,10 +10243,10 @@
     "greenhouse:SentinelOne:43f59280aa841c2b9559": {
       "company": "SentinelOne",
       "eligible": false,
-      "fingerprint": "a67c3d9ec914f046f4eb608b",
+      "fingerprint": "9432ae13113d6f2517dda140",
       "first_seen_at": "2026-11-03T16:42:16+00:00",
-      "last_seen_at": "2026-12-03T17:47:20+00:00",
-      "title": "Senior Manager, Customer Strategy & Operations (East Coast)",
+      "last_seen_at": "2026-12-07T19:34:41+00:00",
+      "title": "Senior Manager, Customer Strategy & Operations",
       "url": "https://www.sentinelone.com/jobs/?gh_jid=8005682003"
     },
     "greenhouse:SentinelOne:45444e5d4219d7c2bc63": {
