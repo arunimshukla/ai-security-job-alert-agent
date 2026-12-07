@@ -50,9 +50,9 @@
     "ashby:Abnormal Security:0c74d36ba04358be6a50": {
       "company": "Abnormal Security",
       "eligible": false,
-      "fingerprint": "c5605b356a51262895db8400",
+      "fingerprint": "842fa8a62588c0bb0288cdc4",
       "first_seen_at": "2026-12-05T08:22:16+00:00",
-      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-07T16:32:15+00:00",
       "title": "Senior Software Engineer - Insider Risk",
       "url": "https://jobs.ashbyhq.com/abnormal.ai/002e4274-6e91-44bf-bc59-afe22a17b971/application"
     },
@@ -491,9 +491,9 @@
     "ashby:Abnormal Security:a8937438d185d0c2b704": {
       "company": "Abnormal Security",
       "eligible": false,
-      "fingerprint": "19a10533fcb91c6f61f544cc",
+      "fingerprint": "fd6c0e30c01eeb72ae53c49f",
       "first_seen_at": "2026-12-05T08:22:16+00:00",
-      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-07T16:32:15+00:00",
       "title": "Tech Lead Manager - Product Engineering (Identity Security)",
       "url": "https://jobs.ashbyhq.com/abnormal.ai/09b14914-cd3a-48f0-9ad5-1d82f381a2d6/application"
     },
@@ -910,6 +910,15 @@
       "last_seen_at": "2026-11-25T14:02:25+00:00",
       "title": "UX Researcher",
       "url": "https://jobs.ashbyhq.com/harmonic-security-inc/42c05e65-f630-43da-86a6-407119aed54f/application"
+    },
+    "ashby:Harmonic Security:3ab09f47eb83d4220816": {
+      "company": "Harmonic Security",
+      "eligible": false,
+      "fingerprint": "6417da3d35ca09958abfa2d4",
+      "first_seen_at": "2026-12-07T16:32:15+00:00",
+      "last_seen_at": "2026-12-07T16:32:15+00:00",
+      "title": "Customer Success Manager",
+      "url": "https://jobs.ashbyhq.com/harmonic-security-inc/0900efda-4183-488f-b692-4c27edc664bb/application"
     },
     "ashby:Harmonic Security:45cdb325dfb2735dad8d": {
       "company": "Harmonic Security",
@@ -3076,9 +3085,9 @@
     "discovery:global:44cc4c28930647e888af": {
       "company": "Clera",
       "eligible": false,
-      "fingerprint": "2963401ee8fa721bfb5a0274",
+      "fingerprint": "e53b8f0ac98c1f091b47013a",
       "first_seen_at": "2026-12-07T00:32:16+00:00",
-      "last_seen_at": "2026-12-07T15:32:22+00:00",
+      "last_seen_at": "2026-12-07T16:32:15+00:00",
       "title": "Developer Relations",
       "url": "https://remoteOK.com/remote-jobs/remote-developer-relations-clera-1138631"
     },
@@ -6219,9 +6228,9 @@
     "discovery:global:c9647040da4e3fe0a046": {
       "company": "Vultr",
       "eligible": false,
-      "fingerprint": "f792bb2a0f13d3fa3e24b6aa",
+      "fingerprint": "aa85c7ea04dfc70dd7fa4cb0",
       "first_seen_at": "2026-12-05T08:32:16+00:00",
-      "last_seen_at": "2026-12-07T15:32:22+00:00",
+      "last_seen_at": "2026-12-07T16:32:15+00:00",
       "title": "Software Engineer, Developer Relations",
       "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-developer-relations-vultr-1138556"
     },
