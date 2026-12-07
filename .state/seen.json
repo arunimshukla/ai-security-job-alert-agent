@@ -284,10 +284,10 @@
     "ashby:Abnormal Security:568bde63fecff8a8311b": {
       "company": "Abnormal Security",
       "eligible": false,
-      "fingerprint": "c65171c33537e22e9932c87e",
+      "fingerprint": "911a149a2ae85103986e1f22",
       "first_seen_at": "2026-12-05T08:22:16+00:00",
-      "last_seen_at": "2026-12-07T20:17:15+00:00",
-      "title": "Head of AI Security",
+      "last_seen_at": "2026-12-07T20:47:19+00:00",
+      "title": "Head of AI Security Sales",
       "url": "https://jobs.ashbyhq.com/abnormal.ai/0a886b54-455a-44bc-af44-a7ab8221fdfa/application"
     },
     "ashby:Abnormal Security:5945ba634cb473c52179": {
@@ -2091,6 +2091,15 @@
       "last_seen_at": "2026-12-02T12:02:16+00:00",
       "title": "Product Marketing Manager",
       "url": "https://startup.jobs/product-marketing-manager-martin-company-10922934?utm_source=rss&utm_medium=feed&utm_campaign=remote"
+    },
+    "discovery:global:1c00668a50b1aac6b627": {
+      "company": "Pulse iD",
+      "eligible": false,
+      "fingerprint": "71d78d42639ceb913699ba39",
+      "first_seen_at": "2026-12-07T20:47:19+00:00",
+      "last_seen_at": "2026-12-07T20:47:19+00:00",
+      "title": "Regional Marketing Communications Manager - APAC",
+      "url": "https://weworkremotely.com/remote-jobs/pulse-id-regional-marketing-communications-manager-apac?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs"
     },
     "discovery:global:1c13d9b45ecfbe569ab9": {
       "company": "Dropbox",
