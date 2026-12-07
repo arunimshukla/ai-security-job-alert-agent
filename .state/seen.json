@@ -3049,9 +3049,9 @@
     "discovery:global:44cc4c28930647e888af": {
       "company": "Clera",
       "eligible": false,
-      "fingerprint": "16cd98a24a790cf9c2521e32",
+      "fingerprint": "eaf355689d7248fe2f7370a1",
       "first_seen_at": "2026-12-07T00:32:16+00:00",
-      "last_seen_at": "2026-12-07T04:32:16+00:00",
+      "last_seen_at": "2026-12-07T05:32:17+00:00",
       "title": "Developer Relations",
       "url": "https://remoteOK.com/remote-jobs/remote-developer-relations-clera-1138631"
     },
@@ -6129,9 +6129,9 @@
     "discovery:global:c9647040da4e3fe0a046": {
       "company": "Vultr",
       "eligible": false,
-      "fingerprint": "4ea57679328de3f629492a9e",
+      "fingerprint": "86052bed9c9054d50c4d2748",
       "first_seen_at": "2026-12-05T08:32:16+00:00",
-      "last_seen_at": "2026-12-07T04:32:16+00:00",
+      "last_seen_at": "2026-12-07T05:32:17+00:00",
       "title": "Software Engineer, Developer Relations",
       "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-developer-relations-vultr-1138556"
     },
