@@ -284,9 +284,9 @@
     "ashby:Abnormal Security:568bde63fecff8a8311b": {
       "company": "Abnormal Security",
       "eligible": false,
-      "fingerprint": "ea720097ec5f89b6414070a6",
+      "fingerprint": "7c142a5a8b82ba6739deef6d",
       "first_seen_at": "2026-12-05T08:22:16+00:00",
-      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-07T18:32:17+00:00",
       "title": "Head of AI Security",
       "url": "https://jobs.ashbyhq.com/abnormal.ai/0a886b54-455a-44bc-af44-a7ab8221fdfa/application"
     },
@@ -446,9 +446,9 @@
     "ashby:Abnormal Security:957eb4b52c4ea05f6d82": {
       "company": "Abnormal Security",
       "eligible": false,
-      "fingerprint": "d26b5f6917898a92ca9e6ae1",
+      "fingerprint": "0e1c0278dadf42b3b64ce391",
       "first_seen_at": "2026-12-05T08:22:16+00:00",
-      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-07T18:32:17+00:00",
       "title": "AI Security Sales Executive, TOLA",
       "url": "https://jobs.ashbyhq.com/abnormal.ai/4c5988a4-ecc5-46bb-85eb-5cf7a1d9682a/application"
     },
@@ -617,9 +617,9 @@
     "ashby:Abnormal Security:ba57b946c5335600b327": {
       "company": "Abnormal Security",
       "eligible": false,
-      "fingerprint": "2d4cbf088da3f0bf573d1e52",
+      "fingerprint": "8d751b5039d725fcfd84b2dd",
       "first_seen_at": "2026-12-05T08:22:16+00:00",
-      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-07T18:32:17+00:00",
       "title": "Revenue Marketing Manager - TOLA/Missouri Valley",
       "url": "https://jobs.ashbyhq.com/abnormal.ai/91ebf245-e4d1-450a-af73-0baf16920220/application"
     },
@@ -3094,9 +3094,9 @@
     "discovery:global:44cc4c28930647e888af": {
       "company": "Clera",
       "eligible": false,
-      "fingerprint": "5f70924a7e670996538db0f4",
+      "fingerprint": "1ad220348402b66f5bff3747",
       "first_seen_at": "2026-12-07T00:32:16+00:00",
-      "last_seen_at": "2026-12-07T17:32:18+00:00",
+      "last_seen_at": "2026-12-07T18:32:17+00:00",
       "title": "Developer Relations",
       "url": "https://remoteOK.com/remote-jobs/remote-developer-relations-clera-1138631"
     },
@@ -6255,9 +6255,9 @@
     "discovery:global:c9647040da4e3fe0a046": {
       "company": "Vultr",
       "eligible": false,
-      "fingerprint": "e77a147228d5d45e62953a77",
+      "fingerprint": "8badca997abbbdf1f1e99d8b",
       "first_seen_at": "2026-12-05T08:32:16+00:00",
-      "last_seen_at": "2026-12-07T17:32:18+00:00",
+      "last_seen_at": "2026-12-07T18:32:17+00:00",
       "title": "Software Engineer, Developer Relations",
       "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-developer-relations-vultr-1138556"
     },
