@@ -590,9 +590,9 @@
     "ashby:Abnormal Security:b7af668a0a3662796199": {
       "company": "Abnormal Security",
       "eligible": false,
-      "fingerprint": "3c259fd6e8ccd14f8590b1f7",
+      "fingerprint": "308fe67b118afc33bb789cce",
       "first_seen_at": "2026-12-05T08:22:16+00:00",
-      "last_seen_at": "2026-12-08T17:32:42+00:00",
+      "last_seen_at": "2026-12-08T17:47:19+00:00",
       "title": "Software Engineer II, Attack Detection",
       "url": "https://jobs.ashbyhq.com/Abnormal.ai/8338ecba-e2ed-4929-bafd-a5b425960be0/application"
     },
