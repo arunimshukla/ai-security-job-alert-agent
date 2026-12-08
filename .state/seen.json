@@ -3551,6 +3551,15 @@
       "title": "Product Marketing Manager",
       "url": "https://remotefirstjobs.com/companies/compass-education/jobs/product-marketing-manager-890309"
     },
+    "discovery:global:52d39ba99f32ac595bd9": {
+      "company": "OKX",
+      "eligible": false,
+      "fingerprint": "f639317b02c53b227474f9b5",
+      "first_seen_at": "2026-12-08T06:47:26+00:00",
+      "last_seen_at": "2026-12-08T06:47:26+00:00",
+      "title": "Sr. Product Marketing Manager, LATAM",
+      "url": "https://weworkremotely.com/remote-jobs/okx-sr-product-marketing-manager-latam?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs"
+    },
     "discovery:global:531187d2b4d0af4f2932": {
       "company": "Coinbase",
       "eligible": false,
@@ -6901,6 +6910,16 @@
       "last_seen_at": "2026-12-03T13:17:19+00:00",
       "title": "VP Product Marketing",
       "url": "https://himalayas.app/companies/sapiens/jobs/vp-product-marketing"
+    },
+    "discovery:global:ddc20b67a4846e2d8b5e": {
+      "company": "Pulumi Corporation",
+      "eligible": true,
+      "fingerprint": "90dbbc4b68907f5a935c58b5",
+      "first_seen_at": "2026-12-08T06:47:26+00:00",
+      "last_alerted_at": "2026-12-08T06:47:26+00:00",
+      "last_seen_at": "2026-12-08T06:47:26+00:00",
+      "title": "Senior Product Marketing Manager",
+      "url": "https://remotefirstjobs.com/companies/pulumi-corporation/jobs/senior-product-marketing-manager-895070"
     },
     "discovery:global:ddf6460aa722ca839906": {
       "company": "Runpod",
