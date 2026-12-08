@@ -284,11 +284,11 @@
     "ashby:Abnormal Security:568bde63fecff8a8311b": {
       "company": "Abnormal Security",
       "eligible": false,
-      "fingerprint": "911a149a2ae85103986e1f22",
+      "fingerprint": "ec2a535110ff0a9d313f5271",
       "first_seen_at": "2026-12-05T08:22:16+00:00",
-      "last_seen_at": "2026-12-07T20:47:19+00:00",
-      "title": "Head of AI Security Sales",
-      "url": "https://jobs.ashbyhq.com/abnormal.ai/0a886b54-455a-44bc-af44-a7ab8221fdfa/application"
+      "last_seen_at": "2026-12-08T15:02:21+00:00",
+      "title": "AVP, AI Security Sales",
+      "url": "https://jobs.ashbyhq.com/Abnormal.ai/0a886b54-455a-44bc-af44-a7ab8221fdfa/application"
     },
     "ashby:Abnormal Security:5945ba634cb473c52179": {
       "company": "Abnormal Security",
@@ -12338,6 +12338,15 @@
       "last_seen_at": "2026-12-03T22:17:17+00:00",
       "title": "Sr. Technical Support Engineer, Frontline",
       "url": "https://www.sentinelone.com/jobs/?gh_jid=8005522003"
+    },
+    "greenhouse:SentinelOne:d374918ffd57c0d8fc5c": {
+      "company": "SentinelOne",
+      "eligible": false,
+      "fingerprint": "f5db2aff8ddbcadf3f0d6741",
+      "first_seen_at": "2026-12-08T15:02:21+00:00",
+      "last_seen_at": "2026-12-08T15:02:21+00:00",
+      "title": "Enterprise Account Executive",
+      "url": "https://www.sentinelone.com/jobs/?gh_jid=8223761003"
     },
     "greenhouse:SentinelOne:d3edb468d466593d541e": {
       "company": "SentinelOne",
