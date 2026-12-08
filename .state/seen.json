@@ -590,11 +590,11 @@
     "ashby:Abnormal Security:b7af668a0a3662796199": {
       "company": "Abnormal Security",
       "eligible": false,
-      "fingerprint": "59ae07c7ac1c4b76d088019a",
+      "fingerprint": "3c259fd6e8ccd14f8590b1f7",
       "first_seen_at": "2026-12-05T08:22:16+00:00",
-      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-08T17:32:42+00:00",
       "title": "Software Engineer II, Attack Detection",
-      "url": "https://jobs.ashbyhq.com/abnormal.ai/8338ecba-e2ed-4929-bafd-a5b425960be0/application"
+      "url": "https://jobs.ashbyhq.com/Abnormal.ai/8338ecba-e2ed-4929-bafd-a5b425960be0/application"
     },
     "ashby:Abnormal Security:b7c79126b020a8458995": {
       "company": "Abnormal Security",
@@ -3176,9 +3176,9 @@
     "discovery:global:44cc4c28930647e888af": {
       "company": "Clera",
       "eligible": false,
-      "fingerprint": "89ce0de6a325c6bdd316f63a",
+      "fingerprint": "8245973bdf098d6d280bcaae",
       "first_seen_at": "2026-12-07T00:32:16+00:00",
-      "last_seen_at": "2026-12-08T16:32:17+00:00",
+      "last_seen_at": "2026-12-08T17:32:42+00:00",
       "title": "Developer Relations",
       "url": "https://remoteOK.com/remote-jobs/remote-developer-relations-clera-1138631"
     },
