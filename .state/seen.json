@@ -356,11 +356,11 @@
     "ashby:Abnormal Security:6e1e2345ecfa3060cf06": {
       "company": "Abnormal Security",
       "eligible": false,
-      "fingerprint": "006329573ab1cd6f95add948",
+      "fingerprint": "cead0b502ab0c8cbc67fe39b",
       "first_seen_at": "2026-12-05T08:22:16+00:00",
-      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-09T19:47:17+00:00",
       "title": "People Program Manager",
-      "url": "https://jobs.ashbyhq.com/abnormal.ai/ac5b9b01-431c-43d8-8b8d-16c8720a3261/application"
+      "url": "https://jobs.ashbyhq.com/Abnormal.ai/ac5b9b01-431c-43d8-8b8d-16c8720a3261/application"
     },
     "ashby:Abnormal Security:6e767047c33033b06868": {
       "company": "Abnormal Security",
@@ -401,11 +401,11 @@
     "ashby:Abnormal Security:85a329e658e55c05be66": {
       "company": "Abnormal Security",
       "eligible": false,
-      "fingerprint": "3d82ba042fb9507519537949",
+      "fingerprint": "3a19ad35f22927ea325d2a68",
       "first_seen_at": "2026-12-05T08:22:16+00:00",
-      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-09T19:47:17+00:00",
       "title": "Area Vice President, West/South Central",
-      "url": "https://jobs.ashbyhq.com/abnormal.ai/70321294-dde1-401c-bd3f-c14648a70dae/application"
+      "url": "https://jobs.ashbyhq.com/Abnormal.ai/70321294-dde1-401c-bd3f-c14648a70dae/application"
     },
     "ashby:Abnormal Security:896eb91fa4442ca0712e": {
       "company": "Abnormal Security",
@@ -419,9 +419,9 @@
     "ashby:Abnormal Security:8c52abc992437203fbe3": {
       "company": "Abnormal Security",
       "eligible": false,
-      "fingerprint": "5765df94916337d97e07a97b",
+      "fingerprint": "436fe7db61b01e4ac3906b09",
       "first_seen_at": "2026-12-05T08:22:16+00:00",
-      "last_seen_at": "2026-12-08T21:47:31+00:00",
+      "last_seen_at": "2026-12-09T19:47:17+00:00",
       "title": "Customer Success Manager, Enterprise (Missouri Valley)",
       "url": "https://jobs.ashbyhq.com/Abnormal.ai/afa35a6c-1d6e-4dc2-87bc-432a7f89f475/application"
     },
@@ -550,6 +550,15 @@
       "last_seen_at": "2026-12-05T08:22:16+00:00",
       "title": "MidMarket Sales Engineer - Ohio Valley",
       "url": "https://jobs.ashbyhq.com/abnormal.ai/da241193-980e-4622-a301-22c8185f6ed1/application"
+    },
+    "ashby:Abnormal Security:ac330d380941ecfd0577": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "7527002aaa8b985479645fbf",
+      "first_seen_at": "2026-12-09T19:47:17+00:00",
+      "last_seen_at": "2026-12-09T19:47:17+00:00",
+      "title": "Senior Manager, Sales Compensation & Commissions",
+      "url": "https://jobs.ashbyhq.com/Abnormal.ai/9ac60b48-7394-4477-b27e-9d79dc2bbc53/application"
     },
     "ashby:Abnormal Security:ace9998003c4f13211d4": {
       "company": "Abnormal Security",
