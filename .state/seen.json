@@ -554,9 +554,9 @@
     "ashby:Abnormal Security:ac330d380941ecfd0577": {
       "company": "Abnormal Security",
       "eligible": false,
-      "fingerprint": "7527002aaa8b985479645fbf",
+      "fingerprint": "1877d96f2f1a63b88b99df40",
       "first_seen_at": "2026-12-09T19:47:17+00:00",
-      "last_seen_at": "2026-12-09T19:47:17+00:00",
+      "last_seen_at": "2026-12-09T23:47:21+00:00",
       "title": "Senior Manager, Sales Compensation & Commissions",
       "url": "https://jobs.ashbyhq.com/Abnormal.ai/9ac60b48-7394-4477-b27e-9d79dc2bbc53/application"
     },
