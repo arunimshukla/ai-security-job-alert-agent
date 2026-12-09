@@ -3185,9 +3185,9 @@
     "discovery:global:44cc4c28930647e888af": {
       "company": "Clera",
       "eligible": false,
-      "fingerprint": "09740a5ff8679d22e510fe86",
+      "fingerprint": "dd8a7cc564a5bfbb639fbab4",
       "first_seen_at": "2026-12-07T00:32:16+00:00",
-      "last_seen_at": "2026-12-09T00:32:18+00:00",
+      "last_seen_at": "2026-12-09T01:32:18+00:00",
       "title": "Developer Relations",
       "url": "https://remoteOK.com/remote-jobs/remote-developer-relations-clera-1138631"
     },
@@ -11222,6 +11222,15 @@
       "last_seen_at": "2026-11-03T16:42:16+00:00",
       "title": "Sr Staff Technical Success Executive",
       "url": "https://www.sentinelone.com/jobs/?gh_jid=8039863003"
+    },
+    "greenhouse:SentinelOne:79ada0d7945762586473": {
+      "company": "SentinelOne",
+      "eligible": false,
+      "fingerprint": "73804176e672c5cc333d2286",
+      "first_seen_at": "2026-12-09T01:32:18+00:00",
+      "last_seen_at": "2026-12-09T01:32:18+00:00",
+      "title": "Financial Planning & Analysis Intern",
+      "url": "https://www.sentinelone.com/jobs/?gh_jid=8211062003"
     },
     "greenhouse:SentinelOne:7a4e8bab57aa0aae4a19": {
       "company": "SentinelOne",
