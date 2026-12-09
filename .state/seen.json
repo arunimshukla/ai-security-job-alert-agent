@@ -137,6 +137,15 @@
       "title": "Enterprise Account Executive - Chicago",
       "url": "https://jobs.ashbyhq.com/abnormal.ai/a5a063af-771c-4214-a87d-c9f99c34d477/application"
     },
+    "ashby:Abnormal Security:2911af851d9e4170f150": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "d2c8bdba6d9d08bfeeef1324",
+      "first_seen_at": "2026-12-09T08:32:26+00:00",
+      "last_seen_at": "2026-12-09T08:32:26+00:00",
+      "title": "Software Engineer 1",
+      "url": "https://jobs.ashbyhq.com/Abnormal.ai/85e6838f-44a9-4cce-b55f-9728eab51469/application"
+    },
     "ashby:Abnormal Security:313225c7a6138bc515b3": {
       "company": "Abnormal Security",
       "eligible": false,
@@ -3212,9 +3221,9 @@
     "discovery:global:44cc4c28930647e888af": {
       "company": "Clera",
       "eligible": false,
-      "fingerprint": "95fea054c59e0d7da0b4ec11",
+      "fingerprint": "85136f3433e286e79e21bcc9",
       "first_seen_at": "2026-12-07T00:32:16+00:00",
-      "last_seen_at": "2026-12-09T07:32:16+00:00",
+      "last_seen_at": "2026-12-09T08:32:26+00:00",
       "title": "Developer Relations",
       "url": "https://remoteOK.com/remote-jobs/remote-developer-relations-clera-1138631"
     },
