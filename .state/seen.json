@@ -347,11 +347,11 @@
     "ashby:Abnormal Security:6dddbc57dfeac9a0bc1a": {
       "company": "Abnormal Security",
       "eligible": false,
-      "fingerprint": "27295c830a10a14b47c23c84",
+      "fingerprint": "0a7535c1da16f727036bd11b",
       "first_seen_at": "2026-12-05T08:22:16+00:00",
-      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-09T19:17:34+00:00",
       "title": "Senior Strategic Events Manager",
-      "url": "https://jobs.ashbyhq.com/abnormal.ai/97a935d3-9766-48ac-8b48-1a578ce2cfa6/application"
+      "url": "https://jobs.ashbyhq.com/Abnormal.ai/97a935d3-9766-48ac-8b48-1a578ce2cfa6/application"
     },
     "ashby:Abnormal Security:6e1e2345ecfa3060cf06": {
       "company": "Abnormal Security",
@@ -13188,9 +13188,9 @@
     "greenhouse:SentinelOne:f4853676d642c0977479": {
       "company": "SentinelOne",
       "eligible": false,
-      "fingerprint": "2e2b44ca063ab4f91cca4e23",
+      "fingerprint": "a9164a3efae53b7adc768341",
       "first_seen_at": "2026-12-09T17:17:17+00:00",
-      "last_seen_at": "2026-12-09T17:17:17+00:00",
+      "last_seen_at": "2026-12-09T19:17:34+00:00",
       "title": "Technical Partner Trainer",
       "url": "https://www.sentinelone.com/jobs/?gh_jid=8216721003"
     },
