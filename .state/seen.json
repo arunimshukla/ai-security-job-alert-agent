@@ -167,11 +167,11 @@
     "ashby:Abnormal Security:35937b8e256990421df3": {
       "company": "Abnormal Security",
       "eligible": false,
-      "fingerprint": "df5e6d6ab0f7dd24ed27ff94",
+      "fingerprint": "0f2d164df2bd98f3e6912487",
       "first_seen_at": "2026-12-05T08:22:16+00:00",
-      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-10T14:32:23+00:00",
       "title": "Senior Director, Field Operations",
-      "url": "https://jobs.ashbyhq.com/abnormal.ai/f74cd520-13c3-453e-962c-1105a7f09ea9/application"
+      "url": "https://jobs.ashbyhq.com/Abnormal.ai/f74cd520-13c3-453e-962c-1105a7f09ea9/application"
     },
     "ashby:Abnormal Security:380a5e2f2a3ac095251c": {
       "company": "Abnormal Security",
@@ -257,11 +257,11 @@
     "ashby:Abnormal Security:526d44da77f3e235b5c2": {
       "company": "Abnormal Security",
       "eligible": false,
-      "fingerprint": "2ae6dd4a0df449402805e746",
+      "fingerprint": "c12ee77f16a04f5464d291a0",
       "first_seen_at": "2026-12-05T08:22:16+00:00",
-      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-10T14:32:23+00:00",
       "title": "Software Engineer 2 - Development Infrastructure",
-      "url": "https://jobs.ashbyhq.com/abnormal.ai/3028f557-6064-4796-9964-c93be403d2d4/application"
+      "url": "https://jobs.ashbyhq.com/Abnormal.ai/3028f557-6064-4796-9964-c93be403d2d4/application"
     },
     "ashby:Abnormal Security:52c6d0be8dfebefb9bf5": {
       "company": "Abnormal Security",
@@ -497,6 +497,15 @@
       "title": "Principal, Pricing & Packaging",
       "url": "https://jobs.ashbyhq.com/abnormal.ai/be11aac4-15ea-49b9-8874-47fbb66a35e2/application"
     },
+    "ashby:Abnormal Security:a3e4b2ededdc31e6cb85": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "10947aa910c2b97eb7151810",
+      "first_seen_at": "2026-12-10T14:32:23+00:00",
+      "last_seen_at": "2026-12-10T14:32:23+00:00",
+      "title": "Strategic Events Specialist, EMEA",
+      "url": "https://jobs.ashbyhq.com/Abnormal.ai/74c94d57-2b80-4755-b74f-7acd6ed2fce6/application"
+    },
     "ashby:Abnormal Security:a4774eab1fbb6169e7e5": {
       "company": "Abnormal Security",
       "eligible": false,
@@ -554,9 +563,9 @@
     "ashby:Abnormal Security:ac330d380941ecfd0577": {
       "company": "Abnormal Security",
       "eligible": false,
-      "fingerprint": "1877d96f2f1a63b88b99df40",
+      "fingerprint": "4ff5f385242ef866f75c8e30",
       "first_seen_at": "2026-12-09T19:47:17+00:00",
-      "last_seen_at": "2026-12-09T23:47:21+00:00",
+      "last_seen_at": "2026-12-10T14:32:23+00:00",
       "title": "Senior Manager, Sales Compensation & Commissions",
       "url": "https://jobs.ashbyhq.com/Abnormal.ai/9ac60b48-7394-4477-b27e-9d79dc2bbc53/application"
     },
@@ -2159,9 +2168,9 @@
     "discovery:global:1a3212265b054c572657": {
       "company": "Revinate",
       "eligible": false,
-      "fingerprint": "f6e4ae6d4d49a6b39997543a",
+      "fingerprint": "6047c7252be7004e25124022",
       "first_seen_at": "2026-12-10T01:32:17+00:00",
-      "last_seen_at": "2026-12-10T13:32:36+00:00",
+      "last_seen_at": "2026-12-10T14:32:23+00:00",
       "title": "Senior Product Marketing Manager",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-revinate-1138792"
     },
