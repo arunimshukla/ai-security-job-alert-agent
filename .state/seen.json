@@ -11703,9 +11703,9 @@
     "greenhouse:SentinelOne:811d9b81988b46a6c190": {
       "company": "SentinelOne",
       "eligible": false,
-      "fingerprint": "8f9df4bbd4d8ee34ee2da234",
+      "fingerprint": "95ad67c15e91b53abc496da2",
       "first_seen_at": "2026-11-03T16:42:16+00:00",
-      "last_seen_at": "2026-11-03T16:42:16+00:00",
+      "last_seen_at": "2026-12-10T12:17:26+00:00",
       "title": "Enterprise Sales Representative",
       "url": "https://www.sentinelone.com/jobs/?gh_jid=7992675003"
     },
