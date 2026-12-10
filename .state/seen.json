@@ -50,11 +50,11 @@
     "ashby:Abnormal Security:095811334aaa191b21ad": {
       "company": "Abnormal Security",
       "eligible": false,
-      "fingerprint": "41e2d2c9c8629470646fe045",
+      "fingerprint": "053bbb805bca2689037dcacb",
       "first_seen_at": "2026-12-05T08:22:16+00:00",
-      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-10T16:02:18+00:00",
       "title": "Integrated Marketing Manager, Global Programs",
-      "url": "https://jobs.ashbyhq.com/abnormal.ai/424f64f9-62c4-4195-8c1a-cf8267062b3f/application"
+      "url": "https://jobs.ashbyhq.com/Abnormal.ai/424f64f9-62c4-4195-8c1a-cf8267062b3f/application"
     },
     "ashby:Abnormal Security:0a3faeadc917b2bc7f98": {
       "company": "Abnormal Security",
@@ -599,11 +599,11 @@
     "ashby:Abnormal Security:ad8906445325e0ef1c26": {
       "company": "Abnormal Security",
       "eligible": false,
-      "fingerprint": "6ba7ffe8c6551add61c83fd7",
+      "fingerprint": "201329518ed35578bdd91b75",
       "first_seen_at": "2026-12-05T08:22:16+00:00",
-      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-10T16:02:18+00:00",
       "title": "Senior Director, Global Enablement",
-      "url": "https://jobs.ashbyhq.com/abnormal.ai/36e75a18-1d73-495a-a2a6-0f8a33448bf6/application"
+      "url": "https://jobs.ashbyhq.com/Abnormal.ai/36e75a18-1d73-495a-a2a6-0f8a33448bf6/application"
     },
     "ashby:Abnormal Security:af7471e61e9be11ef6a9": {
       "company": "Abnormal Security",
@@ -698,11 +698,11 @@
     "ashby:Abnormal Security:ca0926baed699be65546": {
       "company": "Abnormal Security",
       "eligible": false,
-      "fingerprint": "6c583d5c807a6ee145362193",
+      "fingerprint": "6942a0d24b766b99b7614c9f",
       "first_seen_at": "2026-12-05T08:22:16+00:00",
-      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-10T16:02:18+00:00",
       "title": "Threat Researcher",
-      "url": "https://jobs.ashbyhq.com/abnormal.ai/d02e5029-32e6-4135-93f3-21df1860702d/application"
+      "url": "https://jobs.ashbyhq.com/Abnormal.ai/d02e5029-32e6-4135-93f3-21df1860702d/application"
     },
     "ashby:Abnormal Security:caae250d7411c49834ce": {
       "company": "Abnormal Security",
@@ -797,11 +797,11 @@
     "ashby:Abnormal Security:f363a854490f5788b77f": {
       "company": "Abnormal Security",
       "eligible": false,
-      "fingerprint": "d8dd8376dd70f0f5314d4a11",
+      "fingerprint": "1dfd77e71ec537fb09a9f750",
       "first_seen_at": "2026-12-05T08:22:16+00:00",
-      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-10T16:02:18+00:00",
       "title": "Director of Security Engineering",
-      "url": "https://jobs.ashbyhq.com/abnormal.ai/15f55363-9e1f-46fd-b6f5-0ef07bee01ba/application"
+      "url": "https://jobs.ashbyhq.com/Abnormal.ai/15f55363-9e1f-46fd-b6f5-0ef07bee01ba/application"
     },
     "ashby:Abnormal Security:f702d1af34ac335638d6": {
       "company": "Abnormal Security",
@@ -11367,6 +11367,15 @@
       "title": "Staff Security Researcher - AI Detection",
       "url": "https://www.sentinelone.com/jobs/?gh_jid=7996120003"
     },
+    "greenhouse:SentinelOne:6739d0609e18611d57b2": {
+      "company": "SentinelOne",
+      "eligible": false,
+      "fingerprint": "e0e68876841eca52afb1c194",
+      "first_seen_at": "2026-12-10T16:02:18+00:00",
+      "last_seen_at": "2026-12-10T16:02:18+00:00",
+      "title": "Commercial Sales Representative (Bavaria & Alps)",
+      "url": "https://www.sentinelone.com/jobs/?gh_jid=8229537003"
+    },
     "greenhouse:SentinelOne:687e6798aff63d33b96b": {
       "company": "SentinelOne",
       "eligible": false,
@@ -11766,10 +11775,10 @@
     "greenhouse:SentinelOne:811d9b81988b46a6c190": {
       "company": "SentinelOne",
       "eligible": false,
-      "fingerprint": "95ad67c15e91b53abc496da2",
+      "fingerprint": "7e22b40f6b2ddb809e255719",
       "first_seen_at": "2026-11-03T16:42:16+00:00",
-      "last_seen_at": "2026-12-10T12:17:26+00:00",
-      "title": "Enterprise Sales Representative",
+      "last_seen_at": "2026-12-10T16:02:18+00:00",
+      "title": "Enterprise Account Executive",
       "url": "https://www.sentinelone.com/jobs/?gh_jid=7992675003"
     },
     "greenhouse:SentinelOne:8386fc66747c9a8341b2": {
