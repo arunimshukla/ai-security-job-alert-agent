@@ -140,9 +140,9 @@
     "ashby:Abnormal Security:2911af851d9e4170f150": {
       "company": "Abnormal Security",
       "eligible": false,
-      "fingerprint": "d2c8bdba6d9d08bfeeef1324",
+      "fingerprint": "80594f619f99a2d326210e6f",
       "first_seen_at": "2026-12-09T08:32:26+00:00",
-      "last_seen_at": "2026-12-09T08:32:26+00:00",
+      "last_seen_at": "2026-12-10T13:32:36+00:00",
       "title": "Software Engineer 1",
       "url": "https://jobs.ashbyhq.com/Abnormal.ai/85e6838f-44a9-4cce-b55f-9728eab51469/application"
     },
@@ -365,9 +365,9 @@
     "ashby:Abnormal Security:6e767047c33033b06868": {
       "company": "Abnormal Security",
       "eligible": false,
-      "fingerprint": "268159b47f02c363e1883457",
+      "fingerprint": "7c68c7fe6ef73a7166e5cae4",
       "first_seen_at": "2026-12-05T08:22:16+00:00",
-      "last_seen_at": "2026-12-10T13:17:21+00:00",
+      "last_seen_at": "2026-12-10T13:32:36+00:00",
       "title": "Senior Software Engineer - Backend (ISPM)",
       "url": "https://jobs.ashbyhq.com/Abnormal.ai/7cde31c3-bd21-4cdb-82c3-d39fc8e8ef9a/application"
     },
@@ -626,11 +626,11 @@
     "ashby:Abnormal Security:ba3278129bff14ad8227": {
       "company": "Abnormal Security",
       "eligible": false,
-      "fingerprint": "1aa4763433aca923c482bd97",
+      "fingerprint": "f2a1cc1e1e99f059e1701680",
       "first_seen_at": "2026-12-05T08:22:16+00:00",
-      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-10T13:32:36+00:00",
       "title": "Software Engineer 2 - ADEX",
-      "url": "https://jobs.ashbyhq.com/abnormal.ai/f64f7321-f6f2-4934-b1f2-1536c56a3e0f/application"
+      "url": "https://jobs.ashbyhq.com/Abnormal.ai/f64f7321-f6f2-4934-b1f2-1536c56a3e0f/application"
     },
     "ashby:Abnormal Security:ba57b946c5335600b327": {
       "company": "Abnormal Security",
@@ -680,20 +680,20 @@
     "ashby:Abnormal Security:caae250d7411c49834ce": {
       "company": "Abnormal Security",
       "eligible": false,
-      "fingerprint": "4e1a62532e510fa758982739",
+      "fingerprint": "cde847e94911721fcbfde074",
       "first_seen_at": "2026-12-05T08:22:16+00:00",
-      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-10T13:32:36+00:00",
       "title": "Senior Software Engineer - Multi-Product Platform",
-      "url": "https://jobs.ashbyhq.com/abnormal.ai/b7d4b024-df4b-4a9d-9e0b-d2ed458b8cbb/application"
+      "url": "https://jobs.ashbyhq.com/Abnormal.ai/b7d4b024-df4b-4a9d-9e0b-d2ed458b8cbb/application"
     },
     "ashby:Abnormal Security:cdefa832b1c7d9f9f727": {
       "company": "Abnormal Security",
       "eligible": false,
-      "fingerprint": "dd916dfb628a0cbed06effde",
+      "fingerprint": "5ef79432bb5e803ce5c37d1e",
       "first_seen_at": "2026-12-05T08:22:16+00:00",
-      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-10T13:32:36+00:00",
       "title": "Senior Software Engineer - Message Security Detection",
-      "url": "https://jobs.ashbyhq.com/abnormal.ai/f12aa0c1-d02c-4c23-bac2-738f27562e28/application"
+      "url": "https://jobs.ashbyhq.com/Abnormal.ai/f12aa0c1-d02c-4c23-bac2-738f27562e28/application"
     },
     "ashby:Abnormal Security:e2223689328cb8be7718": {
       "company": "Abnormal Security",
@@ -2159,9 +2159,9 @@
     "discovery:global:1a3212265b054c572657": {
       "company": "Revinate",
       "eligible": false,
-      "fingerprint": "97ef87f9b455623ba440104a",
+      "fingerprint": "f6e4ae6d4d49a6b39997543a",
       "first_seen_at": "2026-12-10T01:32:17+00:00",
-      "last_seen_at": "2026-12-10T12:32:22+00:00",
+      "last_seen_at": "2026-12-10T13:32:36+00:00",
       "title": "Senior Product Marketing Manager",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-revinate-1138792"
     },
