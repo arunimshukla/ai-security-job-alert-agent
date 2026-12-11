@@ -3803,6 +3803,15 @@
       "title": "Developer Relations Engineer",
       "url": "https://www.arbeitnow.com/jobs/companies/nextcloud/developer-relations-engineer-stuttgart-409029"
     },
+    "discovery:global:4fc8e047a3573bfea9f1": {
+      "company": "StackAdapt",
+      "eligible": false,
+      "fingerprint": "6d8e2cd9e9f087f6c1a2b3bf",
+      "first_seen_at": "2026-12-11T15:02:29+00:00",
+      "last_seen_at": "2026-12-11T15:02:29+00:00",
+      "title": "Principal Product Marketing Manager",
+      "url": "https://startup.jobs/principal-product-marketing-manager-stackadapt-company-11010947?utm_source=rss&utm_medium=feed&utm_campaign=remote"
+    },
     "discovery:global:4ffad0157abeee1d0059": {
       "company": "Revinate",
       "eligible": false,
@@ -13625,6 +13634,15 @@
       "last_seen_at": "2026-11-03T16:42:16+00:00",
       "title": "Senior Threat Intelligence Researcher",
       "url": "https://www.sentinelone.com/jobs/?gh_jid=7999256003"
+    },
+    "greenhouse:SentinelOne:eecd98c41cc0534f4604": {
+      "company": "SentinelOne",
+      "eligible": false,
+      "fingerprint": "7c35bf95e48d6dddc956b85e",
+      "first_seen_at": "2026-12-11T15:02:29+00:00",
+      "last_seen_at": "2026-12-11T15:02:29+00:00",
+      "title": "Director, Enterprise Sales, Southeast (GA, FL)",
+      "url": "https://www.sentinelone.com/jobs/?gh_jid=8230250003"
     },
     "greenhouse:SentinelOne:f0710b7334fa885d6289": {
       "company": "SentinelOne",
