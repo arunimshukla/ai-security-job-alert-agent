@@ -2231,9 +2231,9 @@
     "discovery:global:1a3212265b054c572657": {
       "company": "Revinate",
       "eligible": false,
-      "fingerprint": "8230b16a205aa4d2debcf79c",
+      "fingerprint": "6b795c171d0cf8201532b3bd",
       "first_seen_at": "2026-12-10T01:32:17+00:00",
-      "last_seen_at": "2026-12-11T11:32:16+00:00",
+      "last_seen_at": "2026-12-11T12:32:21+00:00",
       "title": "Senior Product Marketing Manager",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-revinate-1138792"
     },
@@ -4972,6 +4972,15 @@
       "last_seen_at": "2026-12-10T06:17:34+00:00",
       "title": "Sr. Social Media Manager",
       "url": "https://jobicy.com/jobs/154938-sr-social-media-manager"
+    },
+    "discovery:global:7b68c65ead193d91f1a7": {
+      "company": "Horn Druck & Verlag KG",
+      "eligible": false,
+      "fingerprint": "41355a3715d320f2e8b185a1",
+      "first_seen_at": "2026-12-11T12:32:21+00:00",
+      "last_seen_at": "2026-12-11T12:32:21+00:00",
+      "title": "Social Media Manager (m/w/d) \u2013 Schwerpunkt Meta Ads & Performance Marketing",
+      "url": "https://www.arbeitnow.com/jobs/companies/horn-druck-verlag-kg/social-media-manager-schwerpunkt-meta-ads-performance-marketing-berlin-462401"
     },
     "discovery:global:7bb95b4aead100d1f6a9": {
       "company": "RapidSOS",
