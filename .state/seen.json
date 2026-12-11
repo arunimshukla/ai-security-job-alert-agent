@@ -2039,6 +2039,15 @@
       "title": "Developer Relations Engineer",
       "url": "https://weworkremotely.com/remote-jobs/tailscale-developer-relations-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs"
     },
+    "discovery:global:14c38bb642df56e546d3": {
+      "company": "Harness",
+      "eligible": false,
+      "fingerprint": "f8d4341c35fc69ad022d1347",
+      "first_seen_at": "2026-11-10T06:17:17+00:00",
+      "last_seen_at": "2026-12-11T07:17:19+00:00",
+      "title": "Content Engineer, Developer Relations",
+      "url": "https://jobicy.com/jobs/154965-content-engineer-developer-relations"
+    },
     "discovery:global:14da6fa43eb6872b3e4b": {
       "company": "TokPortal",
       "eligible": false,
@@ -3623,6 +3632,15 @@
       "title": "Senior Director of Product Marketing",
       "url": "https://himalayas.app/companies/pindrop/jobs/senior-director-of-product-marketing-7442265178"
     },
+    "discovery:global:4bc6ebeebe2b7764aa6b": {
+      "company": "PubNub",
+      "eligible": false,
+      "fingerprint": "df902e6dc602b51d0802002f",
+      "first_seen_at": "2026-11-05T10:02:16+00:00",
+      "last_seen_at": "2026-12-11T07:17:19+00:00",
+      "title": "Developer Content Marketing Manager",
+      "url": "https://jobicy.com/jobs/160995-developer-content-marketing-manager"
+    },
     "discovery:global:4bef71491793a77691d3": {
       "company": "Juniper Square",
       "eligible": false,
@@ -3842,9 +3860,9 @@
     "discovery:global:51b172dbe48cd6409bc0": {
       "company": "League",
       "eligible": false,
-      "fingerprint": "f1d33e667e84f2a38ce43c6e",
+      "fingerprint": "992362b5fb3896bd7be5ba7d",
       "first_seen_at": "2026-11-20T20:17:16+00:00",
-      "last_seen_at": "2026-11-20T20:17:16+00:00",
+      "last_seen_at": "2026-12-11T07:17:19+00:00",
       "title": "Senior Manager, Product Marketing (remote within the United States)",
       "url": "https://jobicy.com/jobs/163559-senior-manager-product-marketing-remote-within-the-united-states"
     },
@@ -8306,6 +8324,15 @@
       "last_seen_at": "2026-12-03T18:32:22+00:00",
       "title": "Social Media & Content Marketing Manager (m/w/d) \u2013 Minijob, Werkstudent oder Freelance",
       "url": "https://www.arbeitnow.com/jobs/companies/snagzip/social-media-content-marketing-manager-minijob-werkstudent-oder-freelance-berlin-242671"
+    },
+    "discovery:global:f7e9ab48a4d52a97b07b": {
+      "company": "PubNub",
+      "eligible": false,
+      "fingerprint": "4de636166d0a4e36e68233d4",
+      "first_seen_at": "2026-11-05T10:02:16+00:00",
+      "last_seen_at": "2026-12-11T07:17:19+00:00",
+      "title": "Developer Advocate, Blocks.ai",
+      "url": "https://jobicy.com/jobs/160992-developer-advocate-blocks-ai"
     },
     "discovery:global:f89ef872da6a34eda3d9": {
       "company": "LifeWay Christian Resources",
