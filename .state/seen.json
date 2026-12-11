@@ -311,9 +311,9 @@
     "ashby:Abnormal Security:586c98f71fd4f90eff14": {
       "company": "Abnormal Security",
       "eligible": false,
-      "fingerprint": "c32dcadae2a3ebfdfd19e354",
+      "fingerprint": "2ff55b9beb746e2949cf375a",
       "first_seen_at": "2026-12-10T18:17:30+00:00",
-      "last_seen_at": "2026-12-10T18:17:30+00:00",
+      "last_seen_at": "2026-12-11T23:02:19+00:00",
       "title": "Renewals Manager",
       "url": "https://jobs.ashbyhq.com/Abnormal.ai/a1cad227-ad6e-4cd4-b993-50f6f32b27bf/application"
     },
