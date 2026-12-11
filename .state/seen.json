@@ -2240,9 +2240,9 @@
     "discovery:global:1a3212265b054c572657": {
       "company": "Revinate",
       "eligible": false,
-      "fingerprint": "c150e194e41533c2f3fb6262",
+      "fingerprint": "8db1d26fa960fc30bd095ad7",
       "first_seen_at": "2026-12-10T01:32:17+00:00",
-      "last_seen_at": "2026-12-11T18:32:20+00:00",
+      "last_seen_at": "2026-12-11T19:32:18+00:00",
       "title": "Senior Product Marketing Manager",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-revinate-1138792"
     },
@@ -2677,6 +2677,15 @@
       "last_seen_at": "2026-11-22T00:32:14+00:00",
       "title": "Briefing Content Strategist",
       "url": "https://remoteOK.com/remote-jobs/remote-briefing-content-strategist-stripe-1137812"
+    },
+    "discovery:global:27c3ac8994a05df7bfc3": {
+      "company": "Jivpad",
+      "eligible": false,
+      "fingerprint": "3bdd787c104428356b0b71e2",
+      "first_seen_at": "2026-12-11T19:32:18+00:00",
+      "last_seen_at": "2026-12-11T19:32:18+00:00",
+      "title": "Product Marketing Manager",
+      "url": "https://remotegig.in/jobs/jivpad-product-marketing-manager-827afe13"
     },
     "discovery:global:286c6da2ac4b5cd7d3f8": {
       "company": "Community Phone",
@@ -4571,9 +4580,9 @@
     "discovery:global:6c3613d97125cdcfa6ea": {
       "company": "Coder Technologies Inc.",
       "eligible": false,
-      "fingerprint": "d19b127640d346c6baa0a217",
+      "fingerprint": "b04c3c7aeb6b9f2e28a13b45",
       "first_seen_at": "2026-12-11T16:32:31+00:00",
-      "last_seen_at": "2026-12-11T18:32:20+00:00",
+      "last_seen_at": "2026-12-11T19:32:18+00:00",
       "title": "Senior Product Marketing Manager",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-coder-technologies-inc-1138853"
     },
