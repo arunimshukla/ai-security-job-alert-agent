@@ -1687,6 +1687,15 @@
       "title": "Senior Product Marketing Manager, Partnerships",
       "url": "https://himalayas.app/companies/valimail/jobs/senior-product-marketing-manager-partnerships"
     },
+    "discovery:global:0704f664049941dd704d": {
+      "company": "FloQast",
+      "eligible": false,
+      "fingerprint": "e0df6a9255d8f94c22ee78ca",
+      "first_seen_at": "2026-12-11T04:47:15+00:00",
+      "last_seen_at": "2026-12-11T04:47:15+00:00",
+      "title": "Product Marketing Manager",
+      "url": "https://remotefirstjobs.com/companies/floqast/jobs/product-marketing-manager-897414"
+    },
     "discovery:global:0712c1e7289ceb759330": {
       "company": "Mercury",
       "eligible": false,
@@ -10331,6 +10340,15 @@
       "last_seen_at": "2026-11-26T09:47:14+00:00",
       "title": "Senior Infrastructure Engineer - Observability",
       "url": "https://www.sentinelone.com/jobs/?gh_jid=8201274003"
+    },
+    "greenhouse:SentinelOne:0f89ec6755d0d3400a3f": {
+      "company": "SentinelOne",
+      "eligible": false,
+      "fingerprint": "559276d5ffd705a48b5cd0e3",
+      "first_seen_at": "2026-12-11T04:47:15+00:00",
+      "last_seen_at": "2026-12-11T04:47:15+00:00",
+      "title": "SEO Content Manager",
+      "url": "https://www.sentinelone.com/jobs/?gh_jid=8228210003"
     },
     "greenhouse:SentinelOne:0f98fbb3e10e50072f07": {
       "company": "SentinelOne",
