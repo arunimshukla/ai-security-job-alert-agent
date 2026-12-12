@@ -2276,9 +2276,9 @@
     "discovery:global:1a3212265b054c572657": {
       "company": "Revinate",
       "eligible": false,
-      "fingerprint": "8a874fc967e38b93363e811e",
+      "fingerprint": "9d44f49f0a703b5986cd055b",
       "first_seen_at": "2026-12-10T01:32:17+00:00",
-      "last_seen_at": "2026-12-12T17:32:18+00:00",
+      "last_seen_at": "2026-12-12T18:32:25+00:00",
       "title": "Senior Product Marketing Manager",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-revinate-1138792"
     },
@@ -4289,6 +4289,15 @@
       "title": "Senior Director of Product Marketing",
       "url": "https://himalayas.app/companies/tufin/jobs/senior-director-of-product-marketing"
     },
+    "discovery:global:5ad77eca5184cd9d9509": {
+      "company": "brandneo GmbH",
+      "eligible": false,
+      "fingerprint": "2fe93627c37eedd3af7bbddf",
+      "first_seen_at": "2026-12-12T18:32:25+00:00",
+      "last_seen_at": "2026-12-12T18:32:25+00:00",
+      "title": "Senior Social Media Manager:in (m/w/d)",
+      "url": "https://www.arbeitnow.com/jobs/companies/brandneo-gmbh/senior-social-media-managerin-berlin-39515"
+    },
     "discovery:global:5aff1a4cf8819a228a28": {
       "company": "Neo4j",
       "eligible": false,
@@ -4733,9 +4742,9 @@
     "discovery:global:6c3613d97125cdcfa6ea": {
       "company": "Coder Technologies Inc.",
       "eligible": false,
-      "fingerprint": "b86600e03df014afd09084d6",
+      "fingerprint": "9ee2a6b5b46bac2957fd1d8e",
       "first_seen_at": "2026-12-11T16:32:31+00:00",
-      "last_seen_at": "2026-12-12T17:32:18+00:00",
+      "last_seen_at": "2026-12-12T18:32:25+00:00",
       "title": "Senior Product Marketing Manager",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-coder-technologies-inc-1138853"
     },
