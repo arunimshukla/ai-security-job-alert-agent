@@ -2375,9 +2375,9 @@
     "discovery:global:1a3212265b054c572657": {
       "company": "Revinate",
       "eligible": false,
-      "fingerprint": "2a5ab9cb114945bbfc31a365",
+      "fingerprint": "a2c81bb06d8b8ea53b8f5d14",
       "first_seen_at": "2026-12-10T01:32:17+00:00",
-      "last_seen_at": "2026-12-15T17:32:30+00:00",
+      "last_seen_at": "2026-12-15T18:32:23+00:00",
       "title": "Senior Product Marketing Manager",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-revinate-1138792"
     },
@@ -3389,6 +3389,15 @@
       "title": "Technical Marketing Manager",
       "url": "https://remotefirstjobs.com/companies/wrs-health/jobs/technical-marketing-manager-883313"
     },
+    "discovery:global:3b4264633a347dc97f67": {
+      "company": "Intermate Media GmbH",
+      "eligible": false,
+      "fingerprint": "c247e21a682911d8dec89b86",
+      "first_seen_at": "2026-12-15T18:32:23+00:00",
+      "last_seen_at": "2026-12-15T18:32:23+00:00",
+      "title": "Social Media Manager:in (gn)",
+      "url": "https://www.arbeitnow.com/jobs/companies/intermate-media-gmbh/social-media-managerin-gn-berlin-421396"
+    },
     "discovery:global:3ba5dc4ec1941b4f56b9": {
       "company": "Diagrid",
       "eligible": false,
@@ -3941,9 +3950,9 @@
     "discovery:global:4baeab7084fe1834846d": {
       "company": "Qualtrics",
       "eligible": false,
-      "fingerprint": "889d376d31b19846b34ee6b7",
+      "fingerprint": "59dc6804e9cc0fe11b39aec9",
       "first_seen_at": "2026-12-13T02:32:17+00:00",
-      "last_seen_at": "2026-12-15T17:32:30+00:00",
+      "last_seen_at": "2026-12-15T18:32:23+00:00",
       "title": "Senior Product Marketing Manager, Retail",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-retail-qualtrics-1138891"
     },
@@ -5021,9 +5030,9 @@
     "discovery:global:6c3613d97125cdcfa6ea": {
       "company": "Coder Technologies Inc.",
       "eligible": false,
-      "fingerprint": "182b65539f6121262142c9f8",
+      "fingerprint": "de55827340665654e06ed604",
       "first_seen_at": "2026-12-11T16:32:31+00:00",
-      "last_seen_at": "2026-12-15T17:32:30+00:00",
+      "last_seen_at": "2026-12-15T18:32:23+00:00",
       "title": "Senior Product Marketing Manager",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-coder-technologies-inc-1138853"
     },
@@ -8120,9 +8129,9 @@
     "discovery:global:d1e61de6d9b3683e14e2": {
       "company": "Salsify",
       "eligible": false,
-      "fingerprint": "e202b8ed068ac5b5d4707a27",
+      "fingerprint": "e39120f7293a3631afd7ecc7",
       "first_seen_at": "2026-12-13T02:32:17+00:00",
-      "last_seen_at": "2026-12-15T17:32:30+00:00",
+      "last_seen_at": "2026-12-15T18:32:23+00:00",
       "title": "Senior Product Marketing Manager (maternity leave coverage)",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-maternity-leave-coverage-salsify-1138892"
     },
