@@ -123,18 +123,39 @@ class WatcherTests(unittest.TestCase):
         config = json.loads((Path(__file__).parents[1] / "config.json").read_text())
         target = next(t for t in config["targets"] if t["name"] == "Grafyn")
         def card(anchor, title):
-            return (f'<div class="careeritem"><div id="{anchor}"><h4>{title}</h4>'
-                    '<div>Remote</div><p>AI security positioning.</p></div>'
-                    '<div>Location: <p>India</p></div><a href="/shared-form">Apply</a></div>')
+            return (
+                '<div class="grafyn-job-card grafyn-job-row"><div class="grafyn-job-col-pos">'
+                f'<div><h3 class="grafyn-job-title">{title}</h3>'
+                '<span class="grafyn-job-remote-pill">Remote</span></div>'
+                f'<div id="{anchor}"><h3>About the Role</h3>'
+                '<p>AI security positioning.</p><h3>Key Qualifications</h3></div></div>'
+                '<div><span class="grafyn-loc-val">India</span></div>'
+                '<div><a href="/shared-form">Apply</a></div></div>'
+            )
 
         with patch.object(watcher, "fetch_text", return_value=card(
-            "pmm", "Product Marketing Manager (Full-time/Intern/Co-op)"
-        ) + card("content", "Technical Content Writer")):
+            "grafyn-job-details-121", "Product Marketing Manager (Full-time/Intern/Co-op)"
+        ) + card("grafyn-job-details-999", "Technical Content Writer")):
             jobs = watcher.fetch_html_board(target)
         self.assertEqual(len(jobs), 2)
         self.assertNotEqual(jobs[0].key, jobs[1].key)
+        self.assertEqual(jobs[0].key, "html:Grafyn:2ca90b703dfe3b6e826c")
+        self.assertEqual(jobs[0].title, "Product Marketing Manager (Full-time/Intern/Co-op)")
+        self.assertEqual(jobs[0].url, "https://grafyn.ai/careers/#grafyn-job-details-121")
         self.assertEqual(jobs[0].location, "Remote India")
+        self.assertEqual(jobs[0].employment_type, "Full-time track")
         self.assertTrue(watcher.score_job(jobs[0], self.rules).eligible)
+
+    def test_grafyn_board_reports_missing_cards_or_broken_card_markup(self):
+        config = json.loads((Path(__file__).parents[1] / "config.json").read_text())
+        target = next(t for t in config["targets"] if t["name"] == "Grafyn")
+        for body, message in [
+            ("<html><h1>Careers</h1></html>", "No career cards"),
+            ('<div class="grafyn-job-card"><h3>About the Role</h3></div>', "missing its job title"),
+        ]:
+            with self.subTest(body=body), patch.object(watcher, "fetch_text", return_value=body):
+                with self.assertRaisesRegex(ValueError, message):
+                    watcher.fetch_html_board(target)
 
     def test_yc_board_reads_public_role_records_and_uses_detail_evidence(self):
         target = {"name": "YC Startup Jobs", "type": "yc_jobs", "url": "https://www.ycombinator.com/jobs"}

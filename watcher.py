@@ -173,41 +173,59 @@ class BoardPageParser(HTMLParser):
 class JobCardParser(HTMLParser):
     """Collect one record per career card, including boards with shared forms."""
 
-    def __init__(self, card_class: str) -> None:
+    def __init__(
+        self, card_class: str, title_tag: str = "h4", title_class: str = "", location_class: str = "",
+    ) -> None:
         super().__init__()
         self.card_class = card_class
+        self.title_tag = title_tag
+        self.title_class = title_class
+        self.location_class = location_class
+        self.in_location = False
+        self.location_parts: list[str] = []
         self.depth = 0
         self.in_title = False
         self.parts: list[str] = []
         self.title_parts: list[str] = []
         self.anchor = ""
-        self.cards: list[tuple[str, str, str]] = []
+        self.cards: list[tuple[str, str, str, str]] = []
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
         attributes = dict(attrs)
+        classes = (attributes.get("class") or "").split()
         if tag == "div":
-            if not self.depth and self.card_class in (attributes.get("class") or "").split():
-                self.parts, self.title_parts, self.anchor = [], [], ""
+            if not self.depth and self.card_class in classes:
+                self.parts, self.title_parts, self.location_parts, self.anchor = [], [], [], ""
+                self.in_title = self.in_location = False
                 self.depth = 1
             elif self.depth:
                 self.depth += 1
                 self.anchor = self.anchor or attributes.get("id") or ""
-        if self.depth and tag == "h4":
+        if self.depth and tag == self.title_tag and (not self.title_class or self.title_class in classes):
             self.in_title = True
+        if self.depth and tag == "span" and self.location_class in classes:
+            self.in_location = True
 
     def handle_endtag(self, tag: str) -> None:
-        if tag == "h4":
+        if tag == self.title_tag:
             self.in_title = False
+        if tag == "span":
+            self.in_location = False
         if tag == "div" and self.depth:
             self.depth -= 1
             if not self.depth:
-                self.cards.append((clean_text(" ".join(self.title_parts)), clean_text(" ".join(self.parts)), self.anchor))
+                self.cards.append((
+                    clean_text(" ".join(self.title_parts)), clean_text(" ".join(self.parts)),
+                    self.anchor, clean_text(" ".join(self.location_parts)),
+                ))
 
     def handle_data(self, data: str) -> None:
         if self.depth:
             self.parts.append(data)
             if self.in_title:
                 self.title_parts.append(data)
+            if self.in_location:
+                self.location_parts.append(data)
 
 
 def clean_text(value: Any) -> str:
@@ -465,20 +483,29 @@ def fetch_html_board(target: dict[str, Any]) -> list[Job]:
     page_url = target["url"]
     page = fetch_text(page_url)
     if target.get("card_class"):
-        parser = JobCardParser(target["card_class"])
+        parser = JobCardParser(
+            target["card_class"], target.get("card_title_tag", "h4"),
+            target.get("card_title_class", ""), target.get("card_location_class", ""),
+        )
         parser.feed(page)
         if not parser.cards:
             raise ValueError("No career cards found in the public board")
+        if any(not title for title, *_ in parser.cards):
+            raise ValueError("Career card missing its job title")
         jobs = []
-        for title, details, anchor in parser.cards:
+        for title, details, anchor, location in parser.cards:
             if not re.search(target.get("include_text_regex", DEFAULT_HTML_ROLE_REGEX), title):
                 continue
-            match = re.search(target["location_regex"], details)
-            location = clean_text(match.group(1)) if match else ""
+            if not target.get("card_location_class"):
+                match = re.search(target["location_regex"], details)
+                location = clean_text(match.group(1)) if match else ""
             if re.match(r"^Remote\b", details.removeprefix(title).strip(), re.IGNORECASE):
                 location = f"Remote {location}".strip()
+            # A known listing can move to a new anchor when the board is rebuilt.
+            # Keep its existing key so the state retains its alert history.
+            raw_id = target.get("card_key_aliases", {}).get(anchor, anchor or title)
             jobs.append(Job(
-                key=stable_key("html", target["name"], anchor or title, page_url),
+                key=stable_key("html", target["name"], raw_id, page_url),
                 company=target["name"], source="Career page", title=title, location=location,
                 description=details, url=f"{page_url}#{anchor}" if anchor else page_url,
                 employment_type="Full-time track" if FULL_TIME_TRACK.search(title) else "",

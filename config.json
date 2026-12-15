@@ -348,10 +348,15 @@
     {
       "name": "Grafyn",
       "type": "html",
-      "url": "https://www.grafyn.ai/careers",
+      "url": "https://grafyn.ai/careers/",
       "priority": 22,
-      "card_class": "careeritem",
-      "location_regex": "(?i)Location:\\s*([A-Za-z ,]+?)(?=\\s+Apply\\b|$)"
+      "card_class": "grafyn-job-card",
+      "card_title_tag": "h3",
+      "card_title_class": "grafyn-job-title",
+      "card_location_class": "grafyn-loc-val",
+      "card_key_aliases": {
+        "grafyn-job-details-121": "w-node-c31647c8-41ac-496a-f819-4bbdb02a85f6-0779011a"
+      }
     },
     {
       "name": "Straiker",
