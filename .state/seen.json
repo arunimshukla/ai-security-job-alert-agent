@@ -13990,9 +13990,9 @@
     "greenhouse:SentinelOne:b7c1cf5126a44e7b9ce4": {
       "company": "SentinelOne",
       "eligible": false,
-      "fingerprint": "09a68b2941ea2fb4289f6318",
+      "fingerprint": "caa4b74d5b3e11d4b810d016",
       "first_seen_at": "2026-11-03T16:42:16+00:00",
-      "last_seen_at": "2026-11-03T16:42:16+00:00",
+      "last_seen_at": "2026-12-16T04:47:15+00:00",
       "title": "DFIR Analyst",
       "url": "https://www.sentinelone.com/jobs/?gh_jid=7990076003"
     },
