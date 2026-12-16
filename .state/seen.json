@@ -6586,6 +6586,15 @@
       "title": "Product Marketing Lead",
       "url": "https://jobicy.com/jobs/158950-product-marketing-lead-4"
     },
+    "discovery:global:9a2b58e5304752b299f9": {
+      "company": "Toast",
+      "eligible": false,
+      "fingerprint": "419aac45e991d00a57f13ae5",
+      "first_seen_at": "2026-12-16T17:47:21+00:00",
+      "last_seen_at": "2026-12-16T17:47:21+00:00",
+      "title": "Product Marketing Manager, Hotels and S&E",
+      "url": "https://remotefirstjobs.com/companies/toast/jobs/product-marketing-manager-hotels-and-se-900704"
+    },
     "discovery:global:9ac88d48cca26bfe696d": {
       "company": "Litify",
       "eligible": false,
@@ -8314,6 +8323,15 @@
       "last_seen_at": "2026-12-02T17:17:19+00:00",
       "title": "Product Marketing Manager, DBX Platforms",
       "url": "https://jobicy.com/jobs/165477-product-marketing-manager-dbx-platforms"
+    },
+    "discovery:global:d02272199b4eb514dbcb": {
+      "company": "Salsify",
+      "eligible": false,
+      "fingerprint": "ac12ce15507d0f60d302c637",
+      "first_seen_at": "2026-12-16T17:47:21+00:00",
+      "last_seen_at": "2026-12-16T17:47:21+00:00",
+      "title": "Product Marketing Manager (B2B)",
+      "url": "https://remotefirstjobs.com/companies/salsify/jobs/product-marketing-manager-b2b-900725"
     },
     "discovery:global:d0c9a69b1658b9067716": {
       "company": "Horn Druck und Verlag KG",
@@ -13572,6 +13590,15 @@
       "last_seen_at": "2026-12-01T16:02:20+00:00",
       "title": "Solutions Engineer, SLED (West)",
       "url": "https://www.sentinelone.com/jobs/?gh_jid=7997163003"
+    },
+    "greenhouse:SentinelOne:8fafa7d71202dfed4b32": {
+      "company": "SentinelOne",
+      "eligible": false,
+      "fingerprint": "137542676002418474ada8d3",
+      "first_seen_at": "2026-12-16T17:47:21+00:00",
+      "last_seen_at": "2026-12-16T17:47:21+00:00",
+      "title": "Director, Incident Management",
+      "url": "https://www.sentinelone.com/jobs/?gh_jid=8234749003"
     },
     "greenhouse:SentinelOne:90f69d0fe96843e962b8": {
       "company": "SentinelOne",
