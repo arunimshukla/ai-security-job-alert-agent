@@ -3995,9 +3995,9 @@
     "discovery:global:4baeab7084fe1834846d": {
       "company": "Qualtrics",
       "eligible": false,
-      "fingerprint": "37c31b2c50451506e40cb513",
+      "fingerprint": "08181c98cf8c07ab1ae9427a",
       "first_seen_at": "2026-12-13T02:32:17+00:00",
-      "last_seen_at": "2026-12-16T06:32:21+00:00",
+      "last_seen_at": "2026-12-16T07:32:25+00:00",
       "title": "Senior Product Marketing Manager, Retail",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-retail-qualtrics-1138891"
     },
@@ -4400,9 +4400,9 @@
     "discovery:global:534d74ec89070532e38c": {
       "company": "Salesloft",
       "eligible": false,
-      "fingerprint": "ef00eb18fd2c0f98183b3587",
+      "fingerprint": "e918afb9199f369078d16e34",
       "first_seen_at": "2026-12-16T01:32:25+00:00",
-      "last_seen_at": "2026-12-16T06:32:21+00:00",
+      "last_seen_at": "2026-12-16T07:32:25+00:00",
       "title": "Content Marketing Manager",
       "url": "https://remoteOK.com/remote-jobs/remote-content-marketing-manager-salesloft-1138967"
     },
@@ -5120,9 +5120,9 @@
     "discovery:global:6c3613d97125cdcfa6ea": {
       "company": "Coder Technologies Inc.",
       "eligible": false,
-      "fingerprint": "d2739dce44bec64ac2c23ec7",
+      "fingerprint": "e492cda47605f58e228f2403",
       "first_seen_at": "2026-12-11T16:32:31+00:00",
-      "last_seen_at": "2026-12-16T06:32:21+00:00",
+      "last_seen_at": "2026-12-16T07:32:25+00:00",
       "title": "Senior Product Marketing Manager",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-coder-technologies-inc-1138853"
     },
@@ -8327,9 +8327,9 @@
     "discovery:global:d1e61de6d9b3683e14e2": {
       "company": "Salsify",
       "eligible": false,
-      "fingerprint": "d05f75c9cbcaed0e1f4bfeb2",
+      "fingerprint": "64f8ba46755f190a54331e24",
       "first_seen_at": "2026-12-13T02:32:17+00:00",
-      "last_seen_at": "2026-12-16T06:32:21+00:00",
+      "last_seen_at": "2026-12-16T07:32:25+00:00",
       "title": "Senior Product Marketing Manager (maternity leave coverage)",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-maternity-leave-coverage-salsify-1138892"
     },
@@ -9693,6 +9693,15 @@
       "last_seen_at": "2026-11-06T09:17:16+00:00",
       "title": "Product Marketing Director",
       "url": "https://jobicy.com/jobs/159259-product-marketing-director"
+    },
+    "discovery:global:fcd574bd2e1e86838de6": {
+      "company": "Workiva",
+      "eligible": false,
+      "fingerprint": "2fea4aa7d3eb2b7be134d289",
+      "first_seen_at": "2026-12-16T07:32:25+00:00",
+      "last_seen_at": "2026-12-16T07:32:25+00:00",
+      "title": "Product Marketing Operations Director",
+      "url": "https://remoteOK.com/remote-jobs/remote-product-marketing-operations-director-workiva-1138985"
     },
     "discovery:global:fcf95b1cb64a4b40eb84": {
       "company": "Precision AQ",
