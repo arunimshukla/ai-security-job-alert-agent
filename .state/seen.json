@@ -4013,9 +4013,9 @@
     "discovery:global:4baeab7084fe1834846d": {
       "company": "Qualtrics",
       "eligible": false,
-      "fingerprint": "39339c370a445c39b30cf7e0",
+      "fingerprint": "b1e300fc7f4fe04fad610e92",
       "first_seen_at": "2026-12-13T02:32:17+00:00",
-      "last_seen_at": "2026-12-16T11:32:17+00:00",
+      "last_seen_at": "2026-12-16T12:32:16+00:00",
       "title": "Senior Product Marketing Manager, Retail",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-retail-qualtrics-1138891"
     },
@@ -4418,9 +4418,9 @@
     "discovery:global:534d74ec89070532e38c": {
       "company": "Salesloft",
       "eligible": false,
-      "fingerprint": "89517b57093fd5a5ad341428",
+      "fingerprint": "c3275cf4a1236ea9ab61f606",
       "first_seen_at": "2026-12-16T01:32:25+00:00",
-      "last_seen_at": "2026-12-16T11:32:17+00:00",
+      "last_seen_at": "2026-12-16T12:32:16+00:00",
       "title": "Content Marketing Manager",
       "url": "https://remoteOK.com/remote-jobs/remote-content-marketing-manager-salesloft-1138967"
     },
@@ -5138,9 +5138,9 @@
     "discovery:global:6c3613d97125cdcfa6ea": {
       "company": "Coder Technologies Inc.",
       "eligible": false,
-      "fingerprint": "d46626cdcb646871e1b3c79d",
+      "fingerprint": "bb3efc40effe6fee31f8866c",
       "first_seen_at": "2026-12-11T16:32:31+00:00",
-      "last_seen_at": "2026-12-16T11:32:17+00:00",
+      "last_seen_at": "2026-12-16T12:32:16+00:00",
       "title": "Senior Product Marketing Manager",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-coder-technologies-inc-1138853"
     },
@@ -8345,9 +8345,9 @@
     "discovery:global:d1e61de6d9b3683e14e2": {
       "company": "Salsify",
       "eligible": false,
-      "fingerprint": "24f252158f85d6e8b4c5f340",
+      "fingerprint": "380a02477e5a211804ea418a",
       "first_seen_at": "2026-12-13T02:32:17+00:00",
-      "last_seen_at": "2026-12-16T11:32:17+00:00",
+      "last_seen_at": "2026-12-16T12:32:16+00:00",
       "title": "Senior Product Marketing Manager (maternity leave coverage)",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-maternity-leave-coverage-salsify-1138892"
     },
@@ -9715,9 +9715,9 @@
     "discovery:global:fcd574bd2e1e86838de6": {
       "company": "Workiva",
       "eligible": false,
-      "fingerprint": "b479fc007d374343aca3748d",
+      "fingerprint": "f99473bf687e19b252ef9bfd",
       "first_seen_at": "2026-12-16T07:32:25+00:00",
-      "last_seen_at": "2026-12-16T11:32:17+00:00",
+      "last_seen_at": "2026-12-16T12:32:16+00:00",
       "title": "Product Marketing Operations Director",
       "url": "https://remoteOK.com/remote-jobs/remote-product-marketing-operations-director-workiva-1138985"
     },
@@ -12685,9 +12685,9 @@
     "greenhouse:SentinelOne:52da6824a64b5f65dfb0": {
       "company": "SentinelOne",
       "eligible": false,
-      "fingerprint": "57166ebec99b8ae1fb281b4c",
+      "fingerprint": "c592e1bf2b381d88d0f5fd7b",
       "first_seen_at": "2026-11-26T10:02:16+00:00",
-      "last_seen_at": "2026-11-26T10:02:16+00:00",
+      "last_seen_at": "2026-12-16T12:32:16+00:00",
       "title": "Deployment Customer Success Manager (Implementation Success Specialist)",
       "url": "https://www.sentinelone.com/jobs/?gh_jid=8213893003"
     },
@@ -13663,6 +13663,15 @@
       "title": "Senior Software Engineer in Test - Test Platform",
       "url": "https://www.sentinelone.com/jobs/?gh_jid=8011347003"
     },
+    "greenhouse:SentinelOne:99e6d60137c34a15c685": {
+      "company": "SentinelOne",
+      "eligible": false,
+      "fingerprint": "ae86a8b35366f662f5d45a72",
+      "first_seen_at": "2026-12-16T12:32:16+00:00",
+      "last_seen_at": "2026-12-16T12:32:16+00:00",
+      "title": "Sr. Channel Account Executive",
+      "url": "https://www.sentinelone.com/jobs/?gh_jid=8229504003"
+    },
     "greenhouse:SentinelOne:99f238b7e733d11b8bde": {
       "company": "SentinelOne",
       "eligible": false,
@@ -14458,9 +14467,9 @@
     "greenhouse:SentinelOne:d41c75705528d782d2a8": {
       "company": "SentinelOne",
       "eligible": false,
-      "fingerprint": "39ae0b123777d2065f3c1069",
+      "fingerprint": "58a6a20b3dff637ed0ca0661",
       "first_seen_at": "2026-11-26T10:02:16+00:00",
-      "last_seen_at": "2026-11-26T10:02:16+00:00",
+      "last_seen_at": "2026-12-16T12:32:16+00:00",
       "title": "Deployment Customer Success Manager (Implementation Success Specialist)",
       "url": "https://www.sentinelone.com/jobs/?gh_jid=8213953003"
     },
@@ -14800,9 +14809,9 @@
     "greenhouse:SentinelOne:ea99b7aa6be5cd7aff7d": {
       "company": "SentinelOne",
       "eligible": false,
-      "fingerprint": "4ecffbbfb9e43877866915fa",
+      "fingerprint": "19226fd12079264006b0a629",
       "first_seen_at": "2026-11-26T10:02:16+00:00",
-      "last_seen_at": "2026-11-26T10:02:16+00:00",
+      "last_seen_at": "2026-12-16T12:32:16+00:00",
       "title": "Deployment Customer Success Manager (Implementation Success Specialist)",
       "url": "https://www.sentinelone.com/jobs/?gh_jid=8213956003"
     },
