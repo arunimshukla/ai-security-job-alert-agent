@@ -146,6 +146,15 @@
       "title": "Enterprise Account Executive - Chicago",
       "url": "https://jobs.ashbyhq.com/Abnormal.ai/a5a063af-771c-4214-a87d-c9f99c34d477/application"
     },
+    "ashby:Abnormal Security:281e67980b0f1bc8b0ba": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "1819194242b260d884568f19",
+      "first_seen_at": "2026-12-17T14:17:22+00:00",
+      "last_seen_at": "2026-12-17T14:17:22+00:00",
+      "title": "Sr. Customer Success Manager",
+      "url": "https://jobs.ashbyhq.com/Abnormal.ai/3003449c-a02f-4eb6-890e-5129474469ad/application"
+    },
     "ashby:Abnormal Security:2911af851d9e4170f150": {
       "company": "Abnormal Security",
       "eligible": false,
@@ -3883,6 +3892,15 @@
       "last_seen_at": "2026-12-10T21:17:27+00:00",
       "title": "Sr. Product Marketing Manager",
       "url": "https://himalayas.app/companies/crossnokaye/jobs/sr-product-marketing-manager"
+    },
+    "discovery:global:44791c596839939dd726": {
+      "company": "Mercury",
+      "eligible": false,
+      "fingerprint": "92bf5b12a869e16e3d989d15",
+      "first_seen_at": "2026-12-17T14:17:22+00:00",
+      "last_seen_at": "2026-12-17T14:17:22+00:00",
+      "title": "Product Marketing Manager - Banking & Payments",
+      "url": "https://jobicy.com/jobs/169557-product-marketing-manager-banking-payments"
     },
     "discovery:global:44acd6c89b39eff6c798": {
       "company": "ZeroDay Careers",
