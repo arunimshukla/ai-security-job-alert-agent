@@ -344,6 +344,15 @@
       "title": "Renewals Manager",
       "url": "https://jobs.ashbyhq.com/Abnormal.ai/a1cad227-ad6e-4cd4-b993-50f6f32b27bf/application"
     },
+    "ashby:Abnormal Security:588210d4bc9153060ac8": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "ec38df621b7eccc1a043ceb6",
+      "first_seen_at": "2026-12-17T15:02:22+00:00",
+      "last_seen_at": "2026-12-17T15:02:22+00:00",
+      "title": "Mid-Market Account Executive",
+      "url": "https://jobs.ashbyhq.com/Abnormal.ai/6f124c87-4db5-4f20-b779-bd510c98782c/application"
+    },
     "ashby:Abnormal Security:5945ba634cb473c52179": {
       "company": "Abnormal Security",
       "eligible": false,
@@ -415,6 +424,15 @@
       "last_seen_at": "2026-12-10T13:32:36+00:00",
       "title": "Senior Software Engineer - Backend (ISPM)",
       "url": "https://jobs.ashbyhq.com/Abnormal.ai/7cde31c3-bd21-4cdb-82c3-d39fc8e8ef9a/application"
+    },
+    "ashby:Abnormal Security:70750a6381dcfc24169a": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "565acce65ec787471247013f",
+      "first_seen_at": "2026-12-17T15:02:22+00:00",
+      "last_seen_at": "2026-12-17T15:02:22+00:00",
+      "title": "Enterprise Account Executive",
+      "url": "https://jobs.ashbyhq.com/Abnormal.ai/0ebe594a-f1ea-48bc-adba-31239f1ec8ad/application"
     },
     "ashby:Abnormal Security:71ad10bc4aac9c1aadbf": {
       "company": "Abnormal Security",
@@ -5080,6 +5098,15 @@
       "last_seen_at": "2026-11-24T05:17:18+00:00",
       "title": "Product Marketing Manager",
       "url": "https://himalayas.app/companies/hyperiondev/jobs/product-marketing-manager"
+    },
+    "discovery:global:66736773ded6b8167591": {
+      "company": "Databento",
+      "eligible": false,
+      "fingerprint": "9807a93280fd6eeadd2d6947",
+      "first_seen_at": "2026-12-17T15:02:22+00:00",
+      "last_seen_at": "2026-12-17T15:02:22+00:00",
+      "title": "Lead Developer Advocate",
+      "url": "https://startup.jobs/lead-developer-advocate-databento-11067594?utm_source=rss&utm_medium=feed&utm_campaign=remote"
     },
     "discovery:global:667e60b8c67c0c6b5e87": {
       "company": "Ivalua",
@@ -13882,9 +13909,9 @@
     "greenhouse:SentinelOne:933a39232930c597c3b3": {
       "company": "SentinelOne",
       "eligible": false,
-      "fingerprint": "5ea58dfe08975385a199345b",
+      "fingerprint": "f94f452d8b79f50f6fe803a3",
       "first_seen_at": "2026-11-19T11:02:21+00:00",
-      "last_seen_at": "2026-11-19T11:02:21+00:00",
+      "last_seen_at": "2026-12-17T15:02:22+00:00",
       "title": "Senior Sales Operations Manager (EMEA Central)",
       "url": "https://www.sentinelone.com/jobs/?gh_jid=8205631003"
     },
