@@ -77,9 +77,9 @@
     "ashby:Abnormal Security:0cc8156833b14a7441db": {
       "company": "Abnormal Security",
       "eligible": false,
-      "fingerprint": "638f1149bb1e03336e4d961a",
+      "fingerprint": "e66d6286b6bb09e6aefd1b96",
       "first_seen_at": "2026-12-05T08:22:16+00:00",
-      "last_seen_at": "2026-12-13T22:32:16+00:00",
+      "last_seen_at": "2026-12-18T03:17:36+00:00",
       "title": "Enterprise Account Executive - Japan",
       "url": "https://jobs.ashbyhq.com/Abnormal.ai/9e78304e-2f23-4f2e-a5b4-a20902127987/application"
     },
@@ -8152,6 +8152,15 @@
       "last_seen_at": "2026-12-03T05:02:23+00:00",
       "title": "Head of Product Marketing",
       "url": "https://remotefirstjobs.com/companies/cordial/jobs/head-of-product-marketing-892384"
+    },
+    "discovery:global:c189784a04b07f8acb8c": {
+      "company": "Valatam",
+      "eligible": false,
+      "fingerprint": "040e844c46d4b97c5eee3d04",
+      "first_seen_at": "2026-12-18T03:17:36+00:00",
+      "last_seen_at": "2026-12-18T03:17:36+00:00",
+      "title": "Social Media Manager & Content Lead (English/Spanish) - LATAM",
+      "url": "https://himalayas.app/companies/valatam/jobs/social-media-manager-content-lead-english-spanish-latam"
     },
     "discovery:global:c1cb6335909185cb9f9c": {
       "company": "Menlo Security",
