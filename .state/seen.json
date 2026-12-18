@@ -833,9 +833,9 @@
     "ashby:Abnormal Security:d34365de3891d8fa38aa": {
       "company": "Abnormal Security",
       "eligible": false,
-      "fingerprint": "5d96598fba62f6fd9687d56b",
+      "fingerprint": "08ac656ad2b63c70dcea70eb",
       "first_seen_at": "2026-12-18T17:02:22+00:00",
-      "last_seen_at": "2026-12-18T17:02:22+00:00",
+      "last_seen_at": "2026-12-18T19:02:19+00:00",
       "title": "Talent Acquisition Partner",
       "url": "https://jobs.ashbyhq.com/Abnormal.ai/ba8f6324-5655-4bb0-a7af-15ee839806c3/application"
     },
