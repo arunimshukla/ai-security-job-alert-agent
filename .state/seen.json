@@ -4247,9 +4247,9 @@
     "discovery:global:4baeab7084fe1834846d": {
       "company": "Qualtrics",
       "eligible": false,
-      "fingerprint": "4fb6c4f7347c85b6e12569bc",
+      "fingerprint": "e7174315af301e877ef697b2",
       "first_seen_at": "2026-12-13T02:32:17+00:00",
-      "last_seen_at": "2026-12-18T08:32:24+00:00",
+      "last_seen_at": "2026-12-18T09:32:21+00:00",
       "title": "Senior Product Marketing Manager, Retail",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-retail-qualtrics-1138891"
     },
@@ -4652,9 +4652,9 @@
     "discovery:global:534d74ec89070532e38c": {
       "company": "Salesloft",
       "eligible": false,
-      "fingerprint": "44efc385a1a79532dcb0453b",
+      "fingerprint": "7ac6a07f242e800e935a71bc",
       "first_seen_at": "2026-12-16T01:32:25+00:00",
-      "last_seen_at": "2026-12-18T08:32:24+00:00",
+      "last_seen_at": "2026-12-18T09:32:21+00:00",
       "title": "Content Marketing Manager",
       "url": "https://remoteOK.com/remote-jobs/remote-content-marketing-manager-salesloft-1138967"
     },
@@ -5395,6 +5395,15 @@
       "last_seen_at": "2026-12-04T02:02:23+00:00",
       "title": "Content Strategist, Client Programs",
       "url": "https://remotefirstjobs.com/companies/marketone-international/jobs/content-strategist-client-programs-893256"
+    },
+    "discovery:global:6bd5299bbbaba578e3e0": {
+      "company": "ElevenLabs",
+      "eligible": false,
+      "fingerprint": "505c2e67bef21b26be7fd53d",
+      "first_seen_at": "2026-12-18T09:32:21+00:00",
+      "last_seen_at": "2026-12-18T09:32:21+00:00",
+      "title": "Product Marketing - Agents",
+      "url": "https://remotegig.in/jobs/elevenlabs-product-marketing-agents-335cb19a"
     },
     "discovery:global:6bf3e8deb71a023027de": {
       "company": "SMG Swiss Marketplace Group",
@@ -8597,9 +8606,9 @@
     "discovery:global:cbfaad11b489d774658d": {
       "company": "Salsify",
       "eligible": false,
-      "fingerprint": "6ff8c33acee5983bd2bf5879",
+      "fingerprint": "d3361c13011d1197889ef0ed",
       "first_seen_at": "2026-12-17T03:32:18+00:00",
-      "last_seen_at": "2026-12-18T08:32:24+00:00",
+      "last_seen_at": "2026-12-18T09:32:21+00:00",
       "title": "Product Marketing Manager (B2B)",
       "url": "https://remoteOK.com/remote-jobs/remote-product-marketing-manager-b2b-salsify-1139026"
     },
@@ -8795,9 +8804,9 @@
     "discovery:global:d1e61de6d9b3683e14e2": {
       "company": "Salsify",
       "eligible": false,
-      "fingerprint": "ef5a6dbeaa16740261e0262b",
+      "fingerprint": "d14ae84b80e9aca5fa8c9207",
       "first_seen_at": "2026-12-13T02:32:17+00:00",
-      "last_seen_at": "2026-12-18T08:32:24+00:00",
+      "last_seen_at": "2026-12-18T09:32:21+00:00",
       "title": "Senior Product Marketing Manager (maternity leave coverage)",
       "url": "https://remoteOK.com/remote-jobs/remote-senior-product-marketing-manager-maternity-leave-coverage-salsify-1138892"
     },
