@@ -932,9 +932,9 @@
     "ashby:Abnormal Security:fafc8ec88796e987f62c": {
       "company": "Abnormal Security",
       "eligible": false,
-      "fingerprint": "99bd16c2353ebdb312e986c3",
+      "fingerprint": "978341b69e4b3c33fb51a6a8",
       "first_seen_at": "2026-12-16T15:02:22+00:00",
-      "last_seen_at": "2026-12-16T15:02:22+00:00",
+      "last_seen_at": "2026-12-18T17:47:19+00:00",
       "title": "Channel Account Manager",
       "url": "https://jobs.ashbyhq.com/Abnormal.ai/724188c0-3c32-43ac-9d46-9e5b6a5e24b9/application"
     },
