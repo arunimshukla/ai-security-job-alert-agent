@@ -2335,6 +2335,15 @@
       "title": "Director, Product Marketing",
       "url": "https://himalayas.app/companies/vasion/jobs/director-product-marketing"
     },
+    "discovery:global:147e7405887cd866f1d5": {
+      "company": "Encoura",
+      "eligible": false,
+      "fingerprint": "a73e3e73f2ad4696d5c10659",
+      "first_seen_at": "2026-12-18T22:02:25+00:00",
+      "last_seen_at": "2026-12-18T22:02:25+00:00",
+      "title": "Product Marketing Manager",
+      "url": "https://startup.jobs/product-marketing-manager-encoura-company-11086663?utm_source=rss&utm_medium=feed&utm_campaign=remote"
+    },
     "discovery:global:14a89b9097b39edbcaf4": {
       "company": "Tailscale",
       "eligible": true,
@@ -6548,6 +6557,15 @@
       "last_seen_at": "2026-12-06T19:02:18+00:00",
       "title": "Product Marketing Operations Manager | Spain | Remote",
       "url": "https://weworkremotely.com/remote-jobs/grafana-labs-product-marketing-operations-manager-spain-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs"
+    },
+    "discovery:global:8e3fdabf71be3ff773ac": {
+      "company": "Helium 10",
+      "eligible": false,
+      "fingerprint": "ef0cd1fc91a3d2990340c078",
+      "first_seen_at": "2026-12-18T22:02:25+00:00",
+      "last_seen_at": "2026-12-18T22:02:25+00:00",
+      "title": "Content Strategist",
+      "url": "https://startup.jobs/content-strategist-helium-10-11088774?utm_source=rss&utm_medium=feed&utm_campaign=remote"
     },
     "discovery:global:8e76750734eb1b1f2c63": {
       "company": "Appfire",
