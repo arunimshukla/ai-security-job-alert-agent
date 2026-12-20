@@ -4667,6 +4667,15 @@
       "title": "Developer Relations Engineer",
       "url": "https://www.arbeitnow.com/jobs/companies/nextcloud/developer-relations-engineer-stuttgart-409029"
     },
+    "discovery:global:4f8f2a99d964aa786c24": {
+      "company": "Algolia",
+      "eligible": false,
+      "fingerprint": "092ed3eab9d58a2f92b383c1",
+      "first_seen_at": "2026-12-20T18:17:26+00:00",
+      "last_seen_at": "2026-12-20T18:17:26+00:00",
+      "title": "Product Marketing Manager",
+      "url": "https://himalayas.app/companies/algolia/jobs/product-marketing-manager"
+    },
     "discovery:global:4fc8e047a3573bfea9f1": {
       "company": "StackAdapt",
       "eligible": false,
@@ -9871,6 +9880,15 @@
       "last_seen_at": "2026-11-23T20:17:17+00:00",
       "title": "Product Marketing Lead (PLG B2B SaaS, Remote, Ukraine)",
       "url": "https://himalayas.app/companies/dna325/jobs/product-marketing-lead-plg-b2b-saas-remote-ukraine"
+    },
+    "discovery:global:dd1e17991c83539f7d02": {
+      "company": "Skillable",
+      "eligible": false,
+      "fingerprint": "b2334e2e98d5758465b39e40",
+      "first_seen_at": "2026-12-20T18:17:26+00:00",
+      "last_seen_at": "2026-12-20T18:17:26+00:00",
+      "title": "Manager, Product Marketing",
+      "url": "https://himalayas.app/companies/skillable/jobs/manager-product-marketing"
     },
     "discovery:global:dd4262adacfd42aff447": {
       "company": "Camunda",
