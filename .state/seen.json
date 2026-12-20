@@ -4652,9 +4652,9 @@
     "discovery:global:4fef85ff2a2b22db26aa": {
       "company": "Tether Operations Limited",
       "eligible": false,
-      "fingerprint": "94a3b3d1c2dfec6aa6e7c232",
+      "fingerprint": "3580528d3ebf4620b92f2ec4",
       "first_seen_at": "2026-12-19T13:32:17+00:00",
-      "last_seen_at": "2026-12-20T11:32:18+00:00",
+      "last_seen_at": "2026-12-20T12:32:16+00:00",
       "title": "Developer Relations Manager - WDK",
       "url": "https://remoteOK.com/remote-jobs/remote-developer-relations-manager-wdk-tether-operations-limited-1139233"
     },
@@ -5134,6 +5134,15 @@
       "last_seen_at": "2026-11-05T14:17:19+00:00",
       "title": "Content Strategist & Writer - Servicing",
       "url": "https://himalayas.app/companies/ccm-crosscountry-mortgage-llc/jobs/content-strategist-writer-servicing"
+    },
+    "discovery:global:5ac1eed670ea4afa624a": {
+      "company": "Evolution AI",
+      "eligible": false,
+      "fingerprint": "3f83b9518b1bd705416bfdff",
+      "first_seen_at": "2026-12-20T12:32:16+00:00",
+      "last_seen_at": "2026-12-20T12:32:16+00:00",
+      "title": "Social Media Manager m/w/d",
+      "url": "https://www.arbeitnow.com/jobs/companies/evolution-ai/social-media-manager-berlin-201616"
     },
     "discovery:global:5ac219cc5d13d614eb73": {
       "company": "Tufin",
@@ -9164,9 +9173,9 @@
     "discovery:global:cbfaad11b489d774658d": {
       "company": "Salsify",
       "eligible": false,
-      "fingerprint": "670ddf8660c7a3ee68a28492",
+      "fingerprint": "6ed709b49da5606158524c48",
       "first_seen_at": "2026-12-17T03:32:18+00:00",
-      "last_seen_at": "2026-12-20T11:32:18+00:00",
+      "last_seen_at": "2026-12-20T12:32:16+00:00",
       "title": "Product Marketing Manager (B2B)",
       "url": "https://remoteOK.com/remote-jobs/remote-product-marketing-manager-b2b-salsify-1139026"
     },
@@ -10935,6 +10944,15 @@
       "last_seen_at": "2026-12-05T02:47:21+00:00",
       "title": "Director, Product Marketing (Contractor)",
       "url": "https://weworkremotely.com/remote-jobs/glossier-director-product-marketing-contractor?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs"
+    },
+    "discovery:global:fd02d460ea761f6b7011": {
+      "company": "Evolution AI",
+      "eligible": false,
+      "fingerprint": "e3ef91f02cbf711269672910",
+      "first_seen_at": "2026-12-20T12:32:16+00:00",
+      "last_seen_at": "2026-12-20T12:32:16+00:00",
+      "title": "Social Media Manager - Remote - Quereinsteiger",
+      "url": "https://www.arbeitnow.com/jobs/companies/evolution-ai/social-media-manager-remote-quereinsteiger-berlin-296067"
     },
     "discovery:global:fd194fd20753ad4b6d5f": {
       "company": "HumanSignal",
