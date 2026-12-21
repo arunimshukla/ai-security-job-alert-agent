@@ -707,9 +707,9 @@
     "ashby:Abnormal Security:af7471e61e9be11ef6a9": {
       "company": "Abnormal Security",
       "eligible": false,
-      "fingerprint": "f0e23405a3d5a5a696eee7cd",
+      "fingerprint": "95ac9b7cf144776c59b8f7f2",
       "first_seen_at": "2026-12-05T08:22:16+00:00",
-      "last_seen_at": "2026-12-21T20:02:16+00:00",
+      "last_seen_at": "2026-12-21T20:17:22+00:00",
       "title": "Regional Sales Director",
       "url": "https://jobs.ashbyhq.com/Abnormal.ai/d3d3825b-25f0-4144-9d97-5de4d4ad92f8/application"
     },
