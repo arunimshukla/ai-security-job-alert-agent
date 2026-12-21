@@ -707,11 +707,11 @@
     "ashby:Abnormal Security:af7471e61e9be11ef6a9": {
       "company": "Abnormal Security",
       "eligible": false,
-      "fingerprint": "c79bf6c5826bfb29162559f5",
+      "fingerprint": "f0e23405a3d5a5a696eee7cd",
       "first_seen_at": "2026-12-05T08:22:16+00:00",
-      "last_seen_at": "2026-12-05T08:22:16+00:00",
-      "title": "Regional Sales Director (Northwest)",
-      "url": "https://jobs.ashbyhq.com/abnormal.ai/d3d3825b-25f0-4144-9d97-5de4d4ad92f8/application"
+      "last_seen_at": "2026-12-21T20:02:16+00:00",
+      "title": "Regional Sales Director",
+      "url": "https://jobs.ashbyhq.com/Abnormal.ai/d3d3825b-25f0-4144-9d97-5de4d4ad92f8/application"
     },
     "ashby:Abnormal Security:b1902c861acebb8d80ec": {
       "company": "Abnormal Security",
@@ -14625,6 +14625,15 @@
       "last_seen_at": "2026-11-09T14:17:16+00:00",
       "title": "Associate People Generalist",
       "url": "https://www.sentinelone.com/jobs/?gh_jid=8180567003"
+    },
+    "greenhouse:SentinelOne:7777571b00d5f3f48d9a": {
+      "company": "SentinelOne",
+      "eligible": false,
+      "fingerprint": "04be170481cd55ae3f40c7fa",
+      "first_seen_at": "2026-12-21T20:02:16+00:00",
+      "last_seen_at": "2026-12-21T20:02:16+00:00",
+      "title": "Sr. Solutions Engineer, Enterprise (Southeast)",
+      "url": "https://www.sentinelone.com/jobs/?gh_jid=8238606003"
     },
     "greenhouse:SentinelOne:77e8f59236e991c7bb9b": {
       "company": "SentinelOne",
