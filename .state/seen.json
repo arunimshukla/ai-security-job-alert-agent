@@ -4724,9 +4724,9 @@
     "discovery:global:4fef85ff2a2b22db26aa": {
       "company": "Tether Operations Limited",
       "eligible": false,
-      "fingerprint": "7941cded59cbbc6a1a902003",
+      "fingerprint": "ee9cd26a3d6b7db3b1088d37",
       "first_seen_at": "2026-12-19T13:32:17+00:00",
-      "last_seen_at": "2026-12-21T12:32:21+00:00",
+      "last_seen_at": "2026-12-21T13:32:20+00:00",
       "title": "Developer Relations Manager - WDK",
       "url": "https://remoteOK.com/remote-jobs/remote-developer-relations-manager-wdk-tether-operations-limited-1139233"
     },
