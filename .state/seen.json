@@ -824,10 +824,10 @@
     "ashby:Abnormal Security:cdefa832b1c7d9f9f727": {
       "company": "Abnormal Security",
       "eligible": false,
-      "fingerprint": "5ef79432bb5e803ce5c37d1e",
+      "fingerprint": "65548b9e87275d7fc5388ba4",
       "first_seen_at": "2026-12-05T08:22:16+00:00",
-      "last_seen_at": "2026-12-10T13:32:36+00:00",
-      "title": "Senior Software Engineer - Message Security Detection",
+      "last_seen_at": "2026-12-21T08:17:18+00:00",
+      "title": "Senior Software Engineer - Backend (Inbound Email Security)",
       "url": "https://jobs.ashbyhq.com/Abnormal.ai/f12aa0c1-d02c-4c23-bac2-738f27562e28/application"
     },
     "ashby:Abnormal Security:d34365de3891d8fa38aa": {
