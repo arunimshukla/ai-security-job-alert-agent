@@ -896,10 +896,10 @@
     "ashby:Abnormal Security:ed50224ac99b5e6f557a": {
       "company": "Abnormal Security",
       "eligible": false,
-      "fingerprint": "437bfabcad37eedb227f0ab6",
+      "fingerprint": "19a90ecd6783e50b89aae01e",
       "first_seen_at": "2026-12-05T08:22:16+00:00",
-      "last_seen_at": "2026-12-10T02:02:19+00:00",
-      "title": "Major Account Executive - NYC/New Jersey",
+      "last_seen_at": "2026-12-21T21:32:22+00:00",
+      "title": "Major Account Executive, NYC",
       "url": "https://jobs.ashbyhq.com/Abnormal.ai/283817e4-7422-4b71-8182-0882d393b3e2/application"
     },
     "ashby:Abnormal Security:f058f5de3a226ec62234": {
@@ -4733,9 +4733,9 @@
     "discovery:global:4fef85ff2a2b22db26aa": {
       "company": "Tether Operations Limited",
       "eligible": false,
-      "fingerprint": "ba676c7d4ad0c383a02aad6d",
+      "fingerprint": "6fd675cbd78e2136fbcd7117",
       "first_seen_at": "2026-12-19T13:32:17+00:00",
-      "last_seen_at": "2026-12-21T20:32:17+00:00",
+      "last_seen_at": "2026-12-21T21:32:22+00:00",
       "title": "Developer Relations Manager - WDK",
       "url": "https://remoteOK.com/remote-jobs/remote-developer-relations-manager-wdk-tether-operations-limited-1139233"
     },
