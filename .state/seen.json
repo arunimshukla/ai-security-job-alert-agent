@@ -482,10 +482,10 @@
     "ashby:Abnormal Security:85a329e658e55c05be66": {
       "company": "Abnormal Security",
       "eligible": false,
-      "fingerprint": "61f06cc1881fd5d090556e8e",
+      "fingerprint": "40baae07fd3867371b72b3e3",
       "first_seen_at": "2026-12-05T08:22:16+00:00",
-      "last_seen_at": "2026-12-09T20:02:17+00:00",
-      "title": "Area Vice President, West/South Central",
+      "last_seen_at": "2026-12-21T20:32:17+00:00",
+      "title": "Area Vice President, South Central",
       "url": "https://jobs.ashbyhq.com/Abnormal.ai/70321294-dde1-401c-bd3f-c14648a70dae/application"
     },
     "ashby:Abnormal Security:85fe4e0c9c9c8334c7ae": {
@@ -4733,9 +4733,9 @@
     "discovery:global:4fef85ff2a2b22db26aa": {
       "company": "Tether Operations Limited",
       "eligible": false,
-      "fingerprint": "7fa95a77914fceb6a6a01492",
+      "fingerprint": "ba676c7d4ad0c383a02aad6d",
       "first_seen_at": "2026-12-19T13:32:17+00:00",
-      "last_seen_at": "2026-12-21T19:32:17+00:00",
+      "last_seen_at": "2026-12-21T20:32:17+00:00",
       "title": "Developer Relations Manager - WDK",
       "url": "https://remoteOK.com/remote-jobs/remote-developer-relations-manager-wdk-tether-operations-limited-1139233"
     },
