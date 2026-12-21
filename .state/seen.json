@@ -4715,9 +4715,9 @@
     "discovery:global:4fef85ff2a2b22db26aa": {
       "company": "Tether Operations Limited",
       "eligible": false,
-      "fingerprint": "1fa6bb22ca089b68d4191ff1",
+      "fingerprint": "b6cede53c5ffe7489bd29d65",
       "first_seen_at": "2026-12-19T13:32:17+00:00",
-      "last_seen_at": "2026-12-21T07:32:16+00:00",
+      "last_seen_at": "2026-12-21T08:32:17+00:00",
       "title": "Developer Relations Manager - WDK",
       "url": "https://remoteOK.com/remote-jobs/remote-developer-relations-manager-wdk-tether-operations-limited-1139233"
     },
@@ -12384,6 +12384,15 @@
       "last_seen_at": "2026-11-27T09:47:22+00:00",
       "title": "SDE Intern - Frontend",
       "url": "https://job-boards.greenhouse.io/cloudsek/jobs/6200261004"
+    },
+    "greenhouse:CloudSEK:5edd34d20d37e7e3b890": {
+      "company": "CloudSEK",
+      "eligible": false,
+      "fingerprint": "af6efca4410fc351d74f3ec2",
+      "first_seen_at": "2026-12-21T08:32:17+00:00",
+      "last_seen_at": "2026-12-21T08:32:17+00:00",
+      "title": "Security Researcher - Intern",
+      "url": "https://job-boards.greenhouse.io/cloudsek/jobs/6251277004"
     },
     "greenhouse:CloudSEK:68aaaadbff4d64daa4f6": {
       "company": "CloudSEK",
