@@ -374,10 +374,10 @@
     "ashby:Abnormal Security:5efc1a3d9b740662e08f": {
       "company": "Abnormal Security",
       "eligible": false,
-      "fingerprint": "6af8d9cd0e5263c6462752fc",
+      "fingerprint": "e4fe7ce374d60053601633fa",
       "first_seen_at": "2026-12-05T08:22:16+00:00",
-      "last_seen_at": "2026-12-10T01:47:38+00:00",
-      "title": "Director, Customer Success - Public Sector",
+      "last_seen_at": "2026-12-22T21:32:21+00:00",
+      "title": "Director, Customer Success, Public Sector",
       "url": "https://jobs.ashbyhq.com/Abnormal.ai/298ceda0-9cc4-4fd9-871e-0994e298f32b/application"
     },
     "ashby:Abnormal Security:5fb023f6778ed592944c": {
@@ -4796,9 +4796,9 @@
     "discovery:global:4fef85ff2a2b22db26aa": {
       "company": "Tether Operations Limited",
       "eligible": false,
-      "fingerprint": "8119aa9a793f0f0cc2e0fd05",
+      "fingerprint": "5e9c1602c7119cb5721c1bcb",
       "first_seen_at": "2026-12-19T13:32:17+00:00",
-      "last_seen_at": "2026-12-22T20:32:30+00:00",
+      "last_seen_at": "2026-12-22T21:32:21+00:00",
       "title": "Developer Relations Manager - WDK",
       "url": "https://remoteOK.com/remote-jobs/remote-developer-relations-manager-wdk-tether-operations-limited-1139233"
     },
