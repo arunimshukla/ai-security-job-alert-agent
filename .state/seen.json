@@ -4760,9 +4760,9 @@
     "discovery:global:4fef85ff2a2b22db26aa": {
       "company": "Tether Operations Limited",
       "eligible": false,
-      "fingerprint": "5d849ce5e07f74563b628967",
+      "fingerprint": "6e9601e72a92442fbcc4d5e9",
       "first_seen_at": "2026-12-19T13:32:17+00:00",
-      "last_seen_at": "2026-12-22T11:32:27+00:00",
+      "last_seen_at": "2026-12-22T12:32:26+00:00",
       "title": "Developer Relations Manager - WDK",
       "url": "https://remoteOK.com/remote-jobs/remote-developer-relations-manager-wdk-tether-operations-limited-1139233"
     },
@@ -13861,6 +13861,15 @@
       "title": "Senior Technical Support Engineer, AI Security",
       "url": "https://www.sentinelone.com/jobs/?gh_jid=8005597003"
     },
+    "greenhouse:SentinelOne:3cd807f4f90c8504efe3": {
+      "company": "SentinelOne",
+      "eligible": false,
+      "fingerprint": "4bd310a6dbdceaf43fe945e6",
+      "first_seen_at": "2026-12-22T12:32:26+00:00",
+      "last_seen_at": "2026-12-22T12:32:26+00:00",
+      "title": "Senior Infrastructure Engineer",
+      "url": "https://www.sentinelone.com/jobs/?gh_jid=8229663003"
+    },
     "greenhouse:SentinelOne:3cdfb4f59ddd15a22a38": {
       "company": "SentinelOne",
       "eligible": false,
@@ -15184,6 +15193,15 @@
       "title": "Senior Staff InfoSec Risk Specialist (GRC)",
       "url": "https://www.sentinelone.com/jobs/?gh_jid=7920963003"
     },
+    "greenhouse:SentinelOne:964b72d3cfe7a74232b1": {
+      "company": "SentinelOne",
+      "eligible": false,
+      "fingerprint": "7906d40a8614bd97f46fb3e6",
+      "first_seen_at": "2026-12-22T12:32:26+00:00",
+      "last_seen_at": "2026-12-22T12:32:26+00:00",
+      "title": "Senior Infrastructure Engineer",
+      "url": "https://www.sentinelone.com/jobs/?gh_jid=8229664003"
+    },
     "greenhouse:SentinelOne:972abeb5b5a289924678": {
       "company": "SentinelOne",
       "eligible": false,
@@ -16336,6 +16354,15 @@
       "title": "Enterprise Account Executive - NY",
       "url": "https://www.sentinelone.com/jobs/?gh_jid=7798842003"
     },
+    "greenhouse:SentinelOne:e8d0fcb99a9a638ec5c4": {
+      "company": "SentinelOne",
+      "eligible": false,
+      "fingerprint": "7fcd706a695aef1691e559b6",
+      "first_seen_at": "2026-12-22T12:32:26+00:00",
+      "last_seen_at": "2026-12-22T12:32:26+00:00",
+      "title": "Senior Infrastructure Engineer",
+      "url": "https://www.sentinelone.com/jobs/?gh_jid=8229666003"
+    },
     "greenhouse:SentinelOne:e916bb623299a8ee1e41": {
       "company": "SentinelOne",
       "eligible": false,
@@ -16524,6 +16551,15 @@
       "last_seen_at": "2026-12-03T18:02:27+00:00",
       "title": "Staff Backend Software Engineer - Agent Platform (Python/Go)",
       "url": "https://www.sentinelone.com/jobs/?gh_jid=7818963003"
+    },
+    "greenhouse:SentinelOne:f0b9b0c9d294f64c3964": {
+      "company": "SentinelOne",
+      "eligible": false,
+      "fingerprint": "315946d0d167a847d64d5c7f",
+      "first_seen_at": "2026-12-22T12:32:26+00:00",
+      "last_seen_at": "2026-12-22T12:32:26+00:00",
+      "title": "Senior Infrastructure Engineer",
+      "url": "https://www.sentinelone.com/jobs/?gh_jid=8229665003"
     },
     "greenhouse:SentinelOne:f1014d23ac097a129190": {
       "company": "SentinelOne",
