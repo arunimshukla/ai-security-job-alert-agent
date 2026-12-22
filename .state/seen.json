@@ -10504,6 +10504,15 @@
       "title": "Content Strategist",
       "url": "https://himalayas.app/companies/marketone-international/jobs/content-strategist"
     },
+    "discovery:global:e9bb893b1c2fbac8c632": {
+      "company": "PeopleGrove",
+      "eligible": false,
+      "fingerprint": "b10774bad0943fb8ee4ee03b",
+      "first_seen_at": "2026-12-22T06:17:16+00:00",
+      "last_seen_at": "2026-12-22T06:17:16+00:00",
+      "title": "AVP, Product Marketing",
+      "url": "https://remotefirstjobs.com/companies/peoplegrove/jobs/avp-product-marketing-903952"
+    },
     "discovery:global:ea0c486ae7d8dc35e3ce": {
       "company": "Questel",
       "eligible": false,
@@ -17131,6 +17140,15 @@
       "last_seen_at": "2026-12-11T17:02:37+00:00",
       "title": "Partner Sales Manager - United States",
       "url": "https://jobs.lever.co/jumpcloud/bda78646-a0ca-414b-9c7c-83c277787301/apply"
+    },
+    "lever:JumpCloud:bd96ce65f94421575c67": {
+      "company": "JumpCloud",
+      "eligible": false,
+      "fingerprint": "1e3274c7ca717f03ecab3094",
+      "first_seen_at": "2026-12-22T06:17:16+00:00",
+      "last_seen_at": "2026-12-22T06:17:16+00:00",
+      "title": "Software Engineer, Developer Experience - India",
+      "url": "https://jobs.lever.co/jumpcloud/c8ecd304-2d2c-40a2-81d2-17f41e1d6426/apply"
     },
     "lever:JumpCloud:c951223276405a482d5f": {
       "company": "JumpCloud",
