@@ -392,11 +392,11 @@
     "ashby:Abnormal Security:655e0527fd2515058a31": {
       "company": "Abnormal Security",
       "eligible": false,
-      "fingerprint": "5348109a9ad175be7cea8e73",
+      "fingerprint": "80879c7eeb835197aeb162f0",
       "first_seen_at": "2026-12-05T08:22:16+00:00",
-      "last_seen_at": "2026-12-05T08:22:16+00:00",
+      "last_seen_at": "2026-12-24T17:17:53+00:00",
       "title": "Technical Support Engineer",
-      "url": "https://jobs.ashbyhq.com/abnormal.ai/1aa7ebb3-61de-4709-b45f-3ba104e4c6c3/application"
+      "url": "https://jobs.ashbyhq.com/Abnormal.ai/1aa7ebb3-61de-4709-b45f-3ba104e4c6c3/application"
     },
     "ashby:Abnormal Security:6dddbc57dfeac9a0bc1a": {
       "company": "Abnormal Security",
@@ -6286,6 +6286,15 @@
       "last_seen_at": "2026-11-04T12:47:18+00:00",
       "title": "Sr Product Marketing Manager",
       "url": "https://weworkremotely.com/remote-jobs/amwell-sr-product-marketing-manager"
+    },
+    "discovery:global:728dce1d21fc86642748": {
+      "company": "AMT",
+      "eligible": false,
+      "fingerprint": "07bbae53bc43a69b04133e53",
+      "first_seen_at": "2026-12-24T17:17:53+00:00",
+      "last_seen_at": "2026-12-24T17:17:53+00:00",
+      "title": "Marketing Content Strategy Manager",
+      "url": "https://himalayas.app/companies/amt/jobs/marketing-content-strategy-manager"
     },
     "discovery:global:729db3923a51b7028e0b": {
       "company": "Qualtrics",
