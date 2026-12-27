@@ -5372,9 +5372,9 @@
     "discovery:global:5563a326863f52829139": {
       "company": "Zoom",
       "eligible": false,
-      "fingerprint": "b206ba9dc1a1e5a4f45aa3bb",
+      "fingerprint": "4367de70cbe52f3de8000a87",
       "first_seen_at": "2026-12-24T17:32:17+00:00",
-      "last_seen_at": "2026-12-27T05:32:15+00:00",
+      "last_seen_at": "2026-12-27T06:32:19+00:00",
       "title": "Sr. Product Marketing Manager",
       "url": "https://remoteOK.com/remote-jobs/remote-sr-product-marketing-manager-zoom-1139471"
     },
@@ -6804,9 +6804,9 @@
     "discovery:global:79b26a9340fd893bc308": {
       "company": "Lattice",
       "eligible": false,
-      "fingerprint": "a5dec8d1d31266ff1f7d53a2",
+      "fingerprint": "7d6f4c658956037f2cfa4fb9",
       "first_seen_at": "2026-12-25T01:32:20+00:00",
-      "last_seen_at": "2026-12-27T05:32:15+00:00",
+      "last_seen_at": "2026-12-27T06:32:19+00:00",
       "title": "Head of Product Marketing",
       "url": "https://remoteOK.com/remote-jobs/remote-head-of-product-marketing-lattice-1139492"
     },
@@ -7385,6 +7385,15 @@
       "last_seen_at": "2026-12-11T17:32:46+00:00",
       "title": "Director of Product Marketing AI, Data, and Orchestration",
       "url": "https://remotefirstjobs.com/companies/braze/jobs/director-of-product-marketing-ai-data-and-orchestration-895717"
+    },
+    "discovery:global:85adea58932019903a6e": {
+      "company": "Adapty.io",
+      "eligible": false,
+      "fingerprint": "4b17c2e6687f6ea006ddf5fe",
+      "first_seen_at": "2026-12-27T06:32:19+00:00",
+      "last_seen_at": "2026-12-27T06:32:19+00:00",
+      "title": "Developer Advocate (France)",
+      "url": "https://www.arbeitnow.fr/jobs/companies/adaptyio/remote-developer-advocate-france-350338"
     },
     "discovery:global:85ea5c75512678f8ae85": {
       "company": "Unity",
@@ -11443,9 +11452,9 @@
     "discovery:global:ea6b47d0e55291ae5047": {
       "company": "Super Dispatch",
       "eligible": false,
-      "fingerprint": "b482851f98aa21118b326bdd",
+      "fingerprint": "1a79481c4e7001ea90bbf979",
       "first_seen_at": "2026-12-23T22:32:17+00:00",
-      "last_seen_at": "2026-12-27T05:32:15+00:00",
+      "last_seen_at": "2026-12-27T06:32:19+00:00",
       "title": "Sr. Product Marketing Manager",
       "url": "https://remoteOK.com/remote-jobs/remote-sr-product-marketing-manager-super-dispatch-1139433"
     },
