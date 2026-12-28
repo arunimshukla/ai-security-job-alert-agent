@@ -146,6 +146,15 @@
       "title": "Enterprise Account Executive",
       "url": "https://jobs.ashbyhq.com/abnormal.ai/c44f077d-d520-4d45-b4e9-355871ff94af/application"
     },
+    "ashby:Abnormal Security:26f86b1a118c399774f5": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "b32045cd47887fd30bc87190",
+      "first_seen_at": "2026-12-28T22:02:26+00:00",
+      "last_seen_at": "2026-12-28T22:02:26+00:00",
+      "title": "Enterprise Account Executive, SLED Texas",
+      "url": "https://jobs.ashbyhq.com/Abnormal.ai/b01cb113-4276-4ec8-a0aa-ad1f25604a92/application"
+    },
     "ashby:Abnormal Security:27bc783258da6119478c": {
       "company": "Abnormal Security",
       "eligible": false,
@@ -581,9 +590,9 @@
     "ashby:Abnormal Security:94d6729868fd7e7bd425": {
       "company": "Abnormal Security",
       "eligible": false,
-      "fingerprint": "a82a6fcd9fb790ba2f72ee2e",
+      "fingerprint": "911f8f6ac9dbbaa87c0fcaab",
       "first_seen_at": "2026-12-12T01:17:18+00:00",
-      "last_seen_at": "2026-12-14T10:47:16+00:00",
+      "last_seen_at": "2026-12-28T22:02:26+00:00",
       "title": "Product Manager I - AI Security",
       "url": "https://jobs.ashbyhq.com/Abnormal.ai/3ecc29ef-083a-4ccf-b897-c39471d9b1e1/application"
     },
@@ -748,6 +757,15 @@
       "last_seen_at": "2026-12-10T01:47:38+00:00",
       "title": "AI Security Sales Executive, Public Sector",
       "url": "https://jobs.ashbyhq.com/Abnormal.ai/94723e93-aafa-48de-971e-cac04902acd4/application"
+    },
+    "ashby:Abnormal Security:b2408df32cf475f85062": {
+      "company": "Abnormal Security",
+      "eligible": false,
+      "fingerprint": "1523f982ff073e6e52b545ce",
+      "first_seen_at": "2026-12-28T22:02:26+00:00",
+      "last_seen_at": "2026-12-28T22:02:26+00:00",
+      "title": "Major Account Executive, SLED Mid Atlantic",
+      "url": "https://jobs.ashbyhq.com/Abnormal.ai/f616f493-43a0-4f6b-b646-686e66210e4b/application"
     },
     "ashby:Abnormal Security:b2b27c6dd5ccc7d9f1aa": {
       "company": "Abnormal Security",
