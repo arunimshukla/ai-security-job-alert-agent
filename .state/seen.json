@@ -761,9 +761,9 @@
     "ashby:Abnormal Security:b2408df32cf475f85062": {
       "company": "Abnormal Security",
       "eligible": false,
-      "fingerprint": "1523f982ff073e6e52b545ce",
+      "fingerprint": "e335adab5679eedd54c78082",
       "first_seen_at": "2026-12-28T22:02:26+00:00",
-      "last_seen_at": "2026-12-28T22:02:26+00:00",
+      "last_seen_at": "2026-12-28T22:17:25+00:00",
       "title": "Major Account Executive, SLED Mid Atlantic",
       "url": "https://jobs.ashbyhq.com/Abnormal.ai/f616f493-43a0-4f6b-b646-686e66210e4b/application"
     },
@@ -14134,9 +14134,9 @@
     "greenhouse:Dropzone AI:fc0793c5a35c6e3171c0": {
       "company": "Dropzone AI",
       "eligible": false,
-      "fingerprint": "391d68566ed31b923d17fe11",
+      "fingerprint": "fbf704134275b2e8857f2c80",
       "first_seen_at": "2026-11-23T23:47:18+00:00",
-      "last_seen_at": "2026-11-23T23:47:18+00:00",
+      "last_seen_at": "2026-12-28T22:17:25+00:00",
       "title": "Sr. Channel Manager",
       "url": "https://job-boards.greenhouse.io/dropzoneai/jobs/4519751009"
     },
