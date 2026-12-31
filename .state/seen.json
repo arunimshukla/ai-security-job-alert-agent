@@ -7200,9 +7200,9 @@
     "discovery:global:79b26a9340fd893bc308": {
       "company": "Lattice",
       "eligible": false,
-      "fingerprint": "20cb568ede6a47a180579de1",
+      "fingerprint": "055b62f44bf5051d4a6806f0",
       "first_seen_at": "2026-12-25T01:32:20+00:00",
-      "last_seen_at": "2026-12-31T09:32:21+00:00",
+      "last_seen_at": "2026-12-31T10:32:23+00:00",
       "title": "Head of Product Marketing",
       "url": "https://remoteOK.com/remote-jobs/remote-head-of-product-marketing-lattice-1139492"
     },
@@ -11755,6 +11755,15 @@
       "title": "Social Media & Community Coordinator (Remote - Philippines)",
       "url": "https://himalayas.app/companies/altametrics/jobs/social-media-community-coordinator-remote-philippines"
     },
+    "discovery:global:df5a93628fef8210bae9": {
+      "company": "Meister",
+      "eligible": false,
+      "fingerprint": "82f4d3d97b61154245a5dd97",
+      "first_seen_at": "2026-12-31T10:32:23+00:00",
+      "last_seen_at": "2026-12-31T10:32:23+00:00",
+      "title": "Senior Product Marketing Manager (m/f/d)",
+      "url": "https://remotegig.in/jobs/meister-senior-product-marketing-manager-m-f-d-aa1b7c9d"
+    },
     "discovery:global:df5be55509217eba8555": {
       "company": "Bungie",
       "eligible": false,
@@ -12262,9 +12271,9 @@
     "discovery:global:ea6b47d0e55291ae5047": {
       "company": "Super Dispatch",
       "eligible": false,
-      "fingerprint": "29502184a8f0648801c9364f",
+      "fingerprint": "4cf8ce7952d563a09f3b1ac1",
       "first_seen_at": "2026-12-23T22:32:17+00:00",
-      "last_seen_at": "2026-12-31T09:32:21+00:00",
+      "last_seen_at": "2026-12-31T10:32:23+00:00",
       "title": "Sr. Product Marketing Manager",
       "url": "https://remoteOK.com/remote-jobs/remote-sr-product-marketing-manager-super-dispatch-1139433"
     },
