@@ -7416,9 +7416,9 @@
     "discovery:global:79b26a9340fd893bc308": {
       "company": "Lattice",
       "eligible": false,
-      "fingerprint": "5558804df9815fc791ec2624",
+      "fingerprint": "7ccb9cabc60e6e3ae911c769",
       "first_seen_at": "2026-12-25T01:32:20+00:00",
-      "last_seen_at": "2027-01-02T08:32:22+00:00",
+      "last_seen_at": "2027-01-02T09:32:18+00:00",
       "title": "Head of Product Marketing",
       "url": "https://remoteOK.com/remote-jobs/remote-head-of-product-marketing-lattice-1139492"
     },
@@ -10474,6 +10474,15 @@
       "last_seen_at": "2026-12-18T20:17:49+00:00",
       "title": "Developer Relations Engineer - USA",
       "url": "https://jobicy.com/jobs/169904-developer-relations-engineer-usa"
+    },
+    "discovery:global:bbf9c9f70f6663c8a83e": {
+      "company": "Roland Berger",
+      "eligible": false,
+      "fingerprint": "57b4bd671d52ccf1ffdde0d3",
+      "first_seen_at": "2027-01-02T09:32:18+00:00",
+      "last_seen_at": "2027-01-02T09:32:18+00:00",
+      "title": "CNTR | AI Product Marketing Lead (all genders)",
+      "url": "https://remotefirstjobs.com/companies/roland-berger/jobs/cntr-ai-product-marketing-lead-all-genders-920490"
     },
     "discovery:global:bbfb658047f671acb7cb": {
       "company": "webAI",
