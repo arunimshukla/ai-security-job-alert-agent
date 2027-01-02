@@ -7371,9 +7371,9 @@
     "discovery:global:79b26a9340fd893bc308": {
       "company": "Lattice",
       "eligible": false,
-      "fingerprint": "a0f915df54fead2f8db21969",
+      "fingerprint": "132eeeac108c4bfecd21bd86",
       "first_seen_at": "2026-12-25T01:32:20+00:00",
-      "last_seen_at": "2027-01-02T00:32:17+00:00",
+      "last_seen_at": "2027-01-02T01:32:17+00:00",
       "title": "Head of Product Marketing",
       "url": "https://remoteOK.com/remote-jobs/remote-head-of-product-marketing-lattice-1139492"
     },
@@ -12969,6 +12969,15 @@
       "last_seen_at": "2026-12-04T02:02:23+00:00",
       "title": "Product Marketing Manager - GraphAware Solutions",
       "url": "https://remotefirstjobs.com/companies/neo4j/jobs/product-marketing-manager-graphaware-solutions-893210"
+    },
+    "discovery:global:f3f6df581886ebd77415": {
+      "company": "Cresta",
+      "eligible": false,
+      "fingerprint": "9a49dbb8cbae5817d827e5b9",
+      "first_seen_at": "2027-01-02T01:32:17+00:00",
+      "last_seen_at": "2027-01-02T01:32:17+00:00",
+      "title": "Senior Technical Product Marketing Manager, AI Agent",
+      "url": "https://remotefirstjobs.com/companies/cresta/jobs/senior-technical-product-marketing-manager-ai-agent-916962"
     },
     "discovery:global:f4535638b3e0e475d7e0": {
       "company": "Accenture",
